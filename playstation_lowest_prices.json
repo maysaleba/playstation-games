@@ -43481,7 +43481,7 @@
       "currentSale": {
         "price": 1289.7,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1719.6,
         "saleStart": "2026-11-16",
@@ -430029,7 +430029,7 @@
       "currentSale": {
         "price": 1.69,
         "currency": "USD",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1.99,
         "saleStart": "2026-11-16",
