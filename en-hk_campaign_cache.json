@@ -15,45 +15,6 @@
       "lastRan": "",
       "region": "en-hk"
     },
-    "6a3fd66f-f063-4015-aecb-70776fa5e492": {
-      "categoryId": "6a3fd66f-f063-4015-aecb-70776fa5e492",
-      "internalName": "Deals",
-      "emsViewId": "9697ed1c-d2b8-11f1-b77a-beedeb078121",
-      "source": "emsStrandCategoryId",
-      "strandName": "[CRO] [PROMO] Black Friday 2026 Part 2 - Web - Hub - See All Strand - SIEAsia",
-      "parentViewId": "c4544e4c-d2b8-11f1-b77a-beedeb078121",
-      "saleEnds": "2026-11-30T14:59:00.000Z",
-      "sampleProductId": "JP0001-PPSA07253_00-JDNEXTY5BUNDLE01",
-      "sampleProductName": "Just Dance: Decades of Hits (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "discoveredAt": "2026-11-20",
-      "typeFacetCounts": {
-        "FULL_GAME": 470,
-        "GAME_BUNDLE": 149,
-        "PREMIUM_EDITION": 134
-      },
-      "reason": "Type facet count changed",
-      "lastRan": "2026-11-27",
-      "region": "en-hk"
-    },
-    "131585f5-e4d2-44e4-9295-17ec2c4430c9": {
-      "categoryId": "131585f5-e4d2-44e4-9295-17ec2c4430c9",
-      "internalName": "cat.gma.20deals_title1",
-      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
-      "source": "emsBanner",
-      "strandName": "DEALSTOP",
-      "saleEnds": "2026-11-30T14:59:00.000Z",
-      "sampleProductId": "JP0101-PPSA33286_00-SHTOWNFALLDELUXE",
-      "sampleProductName": "SILENT HILL: Townfall - Deluxe Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "discoveredAt": "2026-11-20",
-      "typeFacetCounts": {
-        "FULL_GAME": 5,
-        "GAME_BUNDLE": 10,
-        "PREMIUM_EDITION": 2
-      },
-      "reason": "Type facet count changed",
-      "lastRan": "2026-11-27",
-      "region": "en-hk"
-    },
     "976c3cf7-8dc9-46fb-8691-4603b98224cb": {
       "categoryId": "976c3cf7-8dc9-46fb-8691-4603b98224cb",
       "internalName": "cat.gma.PlayStationIndies",
@@ -387,6 +348,51 @@
       },
       "reason": "Type facet count changed",
       "lastRan": "2026-11-24",
+      "region": "en-hk",
+      "endedReason": "missing from deals page",
+      "endedDetectedAt": "2026-11-30",
+      "ended": true
+    },
+    "6a3fd66f-f063-4015-aecb-70776fa5e492": {
+      "categoryId": "6a3fd66f-f063-4015-aecb-70776fa5e492",
+      "internalName": "Deals",
+      "emsViewId": "9697ed1c-d2b8-11f1-b77a-beedeb078121",
+      "source": "emsStrandCategoryId",
+      "strandName": "[CRO] [PROMO] Black Friday 2026 Part 2 - Web - Hub - See All Strand - SIEAsia",
+      "parentViewId": "c4544e4c-d2b8-11f1-b77a-beedeb078121",
+      "saleEnds": "2026-11-30T14:59:00.000Z",
+      "sampleProductId": "JP0001-PPSA07253_00-JDNEXTY5BUNDLE01",
+      "sampleProductName": "Just Dance: Decades of Hits (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "discoveredAt": "2026-11-20",
+      "typeFacetCounts": {
+        "FULL_GAME": 470,
+        "GAME_BUNDLE": 149,
+        "PREMIUM_EDITION": 134
+      },
+      "reason": "Type facet count changed",
+      "lastRan": "2026-11-27",
+      "region": "en-hk",
+      "endedReason": "missing from deals page",
+      "endedDetectedAt": "2026-11-30",
+      "ended": true
+    },
+    "131585f5-e4d2-44e4-9295-17ec2c4430c9": {
+      "categoryId": "131585f5-e4d2-44e4-9295-17ec2c4430c9",
+      "internalName": "cat.gma.20deals_title1",
+      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
+      "source": "emsBanner",
+      "strandName": "DEALSTOP",
+      "saleEnds": "2026-11-30T14:59:00.000Z",
+      "sampleProductId": "JP0101-PPSA33286_00-SHTOWNFALLDELUXE",
+      "sampleProductName": "SILENT HILL: Townfall - Deluxe Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "discoveredAt": "2026-11-20",
+      "typeFacetCounts": {
+        "FULL_GAME": 5,
+        "GAME_BUNDLE": 10,
+        "PREMIUM_EDITION": 2
+      },
+      "reason": "Type facet count changed",
+      "lastRan": "2026-11-27",
       "region": "en-hk",
       "endedReason": "missing from deals page",
       "endedDetectedAt": "2026-11-30",

@@ -4,13 +4,13 @@
       "categoryId": "3f772501-f6f8-49b7-abac-874a88ca4897",
       "internalName": "cat.gma.AllDeals",
       "emsViewId": "static",
-      "saleEnds": "2026-12-01T07:59:00.000Z",
-      "sampleProductId": "UP0002-PPSA01649_00-CODMW4STANDARD01",
-      "sampleProductName": "Call of Duty®: Modern Warfare® 4",
+      "saleEnds": "2026-12-22T07:59:00.000Z",
+      "sampleProductId": "UP7962-PPSA40569_00-0277910313168600",
+      "sampleProductName": "Hide & Hue",
       "typeFacetCounts": {
-        "FULL_GAME": 2681,
-        "GAME_BUNDLE": 605,
-        "PREMIUM_EDITION": 295
+        "FULL_GAME": 5618,
+        "GAME_BUNDLE": 1121,
+        "PREMIUM_EDITION": 524
       },
       "lastRan": "",
       "region": "en-us"
