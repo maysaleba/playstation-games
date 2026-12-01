@@ -8,50 +8,11 @@
       "sampleProductId": "UP7962-PPSA40569_00-0277910313168600",
       "sampleProductName": "Hide & Hue",
       "typeFacetCounts": {
-        "FULL_GAME": 5618,
-        "GAME_BUNDLE": 1122,
-        "PREMIUM_EDITION": 524
+        "FULL_GAME": 2962,
+        "GAME_BUNDLE": 522,
+        "PREMIUM_EDITION": 240
       },
       "lastRan": "",
-      "region": "en-us"
-    },
-    "a4e0dfc4-22bd-4238-95ae-7ef093fb479a": {
-      "categoryId": "a4e0dfc4-22bd-4238-95ae-7ef093fb479a",
-      "internalName": "cat.gma.20deals_title1",
-      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
-      "source": "emsBanner",
-      "strandName": "DEALSTOP",
-      "saleEnds": "2026-12-01T07:59:00.000Z",
-      "sampleProductId": "JP0101-PPSA33286_00-SHTOWNFALLDELUXE",
-      "sampleProductName": "SILENT HILL: Townfall - Deluxe Edition",
-      "discoveredAt": "2026-11-20",
-      "typeFacetCounts": {
-        "FULL_GAME": 5,
-        "GAME_BUNDLE": 10,
-        "PREMIUM_EDITION": 2
-      },
-      "reason": "Type facet count changed",
-      "lastRan": "2026-11-27",
-      "region": "en-us"
-    },
-    "24379bde-560d-4ba8-8662-2d55d6143888": {
-      "categoryId": "24379bde-560d-4ba8-8662-2d55d6143888",
-      "internalName": "Deals",
-      "emsViewId": "9697ed1c-d2b8-11f1-b77a-beedeb078121",
-      "source": "emsStrandCategoryId",
-      "strandName": "[CRO] [PROMO] Black Friday 2026 Part 2 - Web - Hub - See All Strand - SIEA",
-      "parentViewId": "c4544e4c-d2b8-11f1-b77a-beedeb078121",
-      "saleEnds": "2026-12-01T07:59:00.000Z",
-      "sampleProductId": "UP0001-PPSA07252_00-JDNEXTY5BUNDLE01",
-      "sampleProductName": "Just Dance: Decades of Hits",
-      "discoveredAt": "2026-11-20",
-      "typeFacetCounts": {
-        "FULL_GAME": 487,
-        "GAME_BUNDLE": 168,
-        "PREMIUM_EDITION": 125
-      },
-      "reason": "Type facet count changed",
-      "lastRan": "2026-11-27",
       "region": "en-us"
     },
     "cf1645a7-a2e6-4151-8638-050cff3b1728": {
@@ -489,6 +450,51 @@
       "region": "en-us",
       "endedReason": "missing from deals page",
       "endedDetectedAt": "2026-11-30",
+      "ended": true
+    },
+    "a4e0dfc4-22bd-4238-95ae-7ef093fb479a": {
+      "categoryId": "a4e0dfc4-22bd-4238-95ae-7ef093fb479a",
+      "internalName": "cat.gma.20deals_title1",
+      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
+      "source": "emsBanner",
+      "strandName": "DEALSTOP",
+      "saleEnds": "2026-12-01T07:59:00.000Z",
+      "sampleProductId": "JP0101-PPSA33286_00-SHTOWNFALLDELUXE",
+      "sampleProductName": "SILENT HILL: Townfall - Deluxe Edition",
+      "discoveredAt": "2026-11-20",
+      "typeFacetCounts": {
+        "FULL_GAME": 5,
+        "GAME_BUNDLE": 10,
+        "PREMIUM_EDITION": 2
+      },
+      "reason": "Type facet count changed",
+      "lastRan": "2026-11-27",
+      "region": "en-us",
+      "endedReason": "missing from deals page",
+      "endedDetectedAt": "2026-12-01",
+      "ended": true
+    },
+    "24379bde-560d-4ba8-8662-2d55d6143888": {
+      "categoryId": "24379bde-560d-4ba8-8662-2d55d6143888",
+      "internalName": "Deals",
+      "emsViewId": "9697ed1c-d2b8-11f1-b77a-beedeb078121",
+      "source": "emsStrandCategoryId",
+      "strandName": "[CRO] [PROMO] Black Friday 2026 Part 2 - Web - Hub - See All Strand - SIEA",
+      "parentViewId": "c4544e4c-d2b8-11f1-b77a-beedeb078121",
+      "saleEnds": "2026-12-01T07:59:00.000Z",
+      "sampleProductId": "UP0001-PPSA07252_00-JDNEXTY5BUNDLE01",
+      "sampleProductName": "Just Dance: Decades of Hits",
+      "discoveredAt": "2026-11-20",
+      "typeFacetCounts": {
+        "FULL_GAME": 487,
+        "GAME_BUNDLE": 168,
+        "PREMIUM_EDITION": 125
+      },
+      "reason": "Type facet count changed",
+      "lastRan": "2026-11-27",
+      "region": "en-us",
+      "endedReason": "missing from deals page",
+      "endedDetectedAt": "2026-12-01",
       "ended": true
     }
   }
