@@ -8,9 +8,9 @@
       "sampleProductId": "EP7960-PPSA40570_00-0042945636287161",
       "sampleProductName": "Hide & Hue",
       "typeFacetCounts": {
-        "FULL_GAME": 2619,
-        "GAME_BUNDLE": 513,
-        "PREMIUM_EDITION": 237
+        "FULL_GAME": 2600,
+        "GAME_BUNDLE": 509,
+        "PREMIUM_EDITION": 226
       },
       "lastRan": "",
       "region": "en-tr"
@@ -26,11 +26,12 @@
       "sampleProductName": "Hide & Hue",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 1551,
+        "FULL_GAME": 1552,
         "GAME_BUNDLE": 312,
         "PREMIUM_EDITION": 119
       },
-      "lastRan": "2026-11-30",
+      "reason": "Type facet count changed",
+      "lastRan": "2026-12-03",
       "region": "en-tr"
     },
     "d66e22ee-42b5-4cfc-997d-221cae79ae7d": {
@@ -62,11 +63,12 @@
       "sampleProductName": "Hide & Hue",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 1636,
+        "FULL_GAME": 1637,
         "GAME_BUNDLE": 428,
         "PREMIUM_EDITION": 203
       },
-      "lastRan": "2026-11-30",
+      "reason": "Type facet count changed",
+      "lastRan": "2026-12-03",
       "region": "en-tr"
     }
   },

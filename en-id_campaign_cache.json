@@ -8,9 +8,9 @@
       "sampleProductId": "HP7989-CUSA60230_00-0294952193727571",
       "sampleProductName": "Echo Flight (English)",
       "typeFacetCounts": {
-        "FULL_GAME": 1824,
-        "GAME_BUNDLE": 347,
-        "PREMIUM_EDITION": 175
+        "FULL_GAME": 1802,
+        "GAME_BUNDLE": 344,
+        "PREMIUM_EDITION": 168
       },
       "lastRan": "",
       "region": "en-id"
@@ -26,11 +26,12 @@
       "sampleProductName": "Echo Flight (English)",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 1032,
+        "FULL_GAME": 1033,
         "GAME_BUNDLE": 172,
         "PREMIUM_EDITION": 71
       },
-      "lastRan": "2026-11-30",
+      "reason": "Type facet count changed",
+      "lastRan": "2026-12-03",
       "region": "en-id"
     },
     "747c0b44-e890-4ea0-8134-0c3c4052439b": {
@@ -44,11 +45,12 @@
       "sampleProductName": "Echo Flight (English)",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 1119,
+        "FULL_GAME": 1120,
         "GAME_BUNDLE": 266,
         "PREMIUM_EDITION": 151
       },
-      "lastRan": "2026-11-30",
+      "reason": "Type facet count changed",
+      "lastRan": "2026-12-03",
       "region": "en-id"
     },
     "976c3cf7-8dc9-46fb-8691-4603b98224cb": {
