@@ -27,11 +27,11 @@
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
         "FULL_GAME": 1117,
-        "GAME_BUNDLE": 270,
+        "GAME_BUNDLE": 273,
         "PREMIUM_EDITION": 153
       },
       "reason": "Type facet count changed",
-      "lastRan": "2026-12-03",
+      "lastRan": "2026-12-05",
       "region": "en-sg"
     },
     "1f85c6fc-1c48-4e23-b819-99181cfa0323": {
@@ -46,11 +46,11 @@
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
         "FULL_GAME": 1029,
-        "GAME_BUNDLE": 175,
+        "GAME_BUNDLE": 176,
         "PREMIUM_EDITION": 73
       },
       "reason": "Type facet count changed",
-      "lastRan": "2026-12-03",
+      "lastRan": "2026-12-05",
       "region": "en-sg"
     },
     "976c3cf7-8dc9-46fb-8691-4603b98224cb": {

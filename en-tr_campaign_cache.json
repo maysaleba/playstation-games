@@ -64,11 +64,11 @@
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
         "FULL_GAME": 1637,
-        "GAME_BUNDLE": 428,
+        "GAME_BUNDLE": 431,
         "PREMIUM_EDITION": 203
       },
       "reason": "Type facet count changed",
-      "lastRan": "2026-12-03",
+      "lastRan": "2026-12-05",
       "region": "en-tr"
     }
   },
