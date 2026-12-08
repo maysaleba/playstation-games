@@ -20095,7 +20095,7 @@
       "currentSale": {
         "price": 799,
         "currency": "INR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 799,
         "saleStart": "2026-11-30",
@@ -20123,7 +20123,7 @@
       "currentSale": {
         "price": 440,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 440,
         "saleStart": "2026-11-30",
@@ -78024,7 +78024,7 @@
       "currentSale": {
         "price": 309.6,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 309.6,
         "saleStart": "2026-11-30",
@@ -375777,7 +375777,7 @@
       "currentSale": {
         "price": 599,
         "currency": "INR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 599,
         "saleStart": "2026-11-30",
