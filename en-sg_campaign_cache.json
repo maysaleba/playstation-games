@@ -9,8 +9,8 @@
       "sampleProductName": "Echo Flight (English)",
       "typeFacetCounts": {
         "FULL_GAME": 1799,
-        "GAME_BUNDLE": 348,
-        "PREMIUM_EDITION": 171
+        "GAME_BUNDLE": 349,
+        "PREMIUM_EDITION": 172
       },
       "lastRan": "",
       "region": "en-sg"
@@ -26,12 +26,12 @@
       "sampleProductName": "Echo Flight (English)",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 1117,
+        "FULL_GAME": 1116,
         "GAME_BUNDLE": 273,
         "PREMIUM_EDITION": 153
       },
       "reason": "Type facet count changed",
-      "lastRan": "2026-12-05",
+      "lastRan": "2026-12-09",
       "region": "en-sg"
     },
     "1f85c6fc-1c48-4e23-b819-99181cfa0323": {
@@ -45,12 +45,12 @@
       "sampleProductName": "Echo Flight (English)",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 1029,
+        "FULL_GAME": 1028,
         "GAME_BUNDLE": 176,
         "PREMIUM_EDITION": 73
       },
       "reason": "Type facet count changed",
-      "lastRan": "2026-12-05",
+      "lastRan": "2026-12-09",
       "region": "en-sg"
     },
     "976c3cf7-8dc9-46fb-8691-4603b98224cb": {

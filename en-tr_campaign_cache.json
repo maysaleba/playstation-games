@@ -26,12 +26,12 @@
       "sampleProductName": "Hide & Hue",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 1552,
+        "FULL_GAME": 1551,
         "GAME_BUNDLE": 312,
         "PREMIUM_EDITION": 119
       },
       "reason": "Type facet count changed",
-      "lastRan": "2026-12-03",
+      "lastRan": "2026-12-09",
       "region": "en-tr"
     },
     "d66e22ee-42b5-4cfc-997d-221cae79ae7d": {
@@ -63,12 +63,12 @@
       "sampleProductName": "Hide & Hue",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 1637,
+        "FULL_GAME": 1636,
         "GAME_BUNDLE": 431,
         "PREMIUM_EDITION": 203
       },
       "reason": "Type facet count changed",
-      "lastRan": "2026-12-05",
+      "lastRan": "2026-12-09",
       "region": "en-tr"
     }
   },
