@@ -5,12 +5,12 @@
       "internalName": "cat.gma.AllDeals",
       "emsViewId": "static",
       "saleEnds": "2026-12-21T14:59:00.000Z",
-      "sampleProductId": "HP7989-PPSA40568_00-0794301484158737",
+      "sampleProductId": "HP7989-CUSA60230_00-0294952193727571",
       "sampleProductName": "Echo Flight (English)",
       "typeFacetCounts": {
-        "FULL_GAME": 1773,
-        "GAME_BUNDLE": 334,
-        "PREMIUM_EDITION": 167
+        "FULL_GAME": 1815,
+        "GAME_BUNDLE": 359,
+        "PREMIUM_EDITION": 178
       },
       "lastRan": "",
       "region": "en-hk"
@@ -69,6 +69,24 @@
       },
       "reason": "Type facet count changed",
       "lastRan": "2026-12-09",
+      "region": "en-hk"
+    },
+    "2511d7c7-2aef-4483-b71c-56d944858e0b": {
+      "categoryId": "2511d7c7-2aef-4483-b71c-56d944858e0b",
+      "internalName": "cat.am.The_Game_Awards",
+      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
+      "source": "emsBanner",
+      "strandName": "DEALSTOP",
+      "saleEnds": "2026-12-14T14:59:00.000Z",
+      "sampleProductId": "EP4062-PPSA38292_00-METRO2033R0PS5WW",
+      "sampleProductName": "METRO 2033 Redux (English)",
+      "discoveredAt": "2026-12-10",
+      "typeFacetCounts": {
+        "FULL_GAME": 17,
+        "GAME_BUNDLE": 7,
+        "PREMIUM_EDITION": 10
+      },
+      "lastRan": "2026-12-10",
       "region": "en-hk"
     }
   },

@@ -5081,7 +5081,7 @@
       "currentSale": {
         "price": 171.6,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 171.6,
         "saleStart": "2026-11-30",
@@ -19344,7 +19344,16 @@
     "IN": {
       "price": 299,
       "currency": "INR",
-      "date": "2026-05-26"
+      "date": "2026-05-26",
+      "currentSale": {
+        "price": 499,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 299,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 5.97,
@@ -19363,7 +19372,16 @@
     "TR": {
       "price": 157.35,
       "currency": "TRY",
-      "date": "2026-05-26"
+      "date": "2026-05-26",
+      "currentSale": {
+        "price": 262.25,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 157.35,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 4.49,
@@ -19925,24 +19943,60 @@
   },
   "metro-exodus-gold-edition-ps4-ps5": {
     "ID": {
-      "price": 86850,
+      "price": 64269,
       "currency": "IDR",
-      "date": "2026-05-26"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 64269,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 86850,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
-      "price": 374,
+      "price": 249,
       "currency": "INR",
-      "date": "2026-05-26"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 249,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 374,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 8.38,
+      "price": 5.59,
       "currency": "SGD",
-      "date": "2026-05-26"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 5.59,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 8.38,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 209.85,
+      "price": 139.9,
       "currency": "TRY",
-      "date": "2026-05-26"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 139.9,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 209.85,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 5.99,
@@ -19950,9 +20004,18 @@
       "date": "2026-05-26"
     },
     "HK": {
-      "price": 46.2,
+      "price": 30.8,
       "currency": "HKD",
-      "date": "2026-07-26"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 30.8,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 46.2,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "tannenberg-ps4-ps5": {
@@ -47802,24 +47865,60 @@
   },
   "the-elder-scrolls-v-skyrim-anniversary-edition-+-fallout-4-anniversary-edition-bundle-ps4-ps5": {
     "ID": {
-      "price": 731400,
+      "price": 676545,
       "currency": "IDR",
-      "date": "2026-05-26"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 676545,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 731400,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
-      "price": 3779,
+      "price": 3149,
       "currency": "INR",
-      "date": "2026-05-26"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3149,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 3779,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 67.14,
+      "price": 55.95,
       "currency": "SGD",
-      "date": "2026-05-26"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 55.95,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 67.14,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 1769.4,
+      "price": 1474.5,
       "currency": "TRY",
-      "date": "2026-05-26"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1474.5,
+        "currency": "TRY",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1769.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 53.99,
@@ -47827,9 +47926,18 @@
       "date": "2026-05-26"
     },
     "HK": {
-      "price": 382.8,
+      "price": 319,
       "currency": "HKD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 319,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 382.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "dragon-quest-hd-2d-erdrick-trilogy-collection-ps5": {
@@ -49378,12 +49486,30 @@
     "IN": {
       "price": 1224,
       "currency": "INR",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 1224,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1224,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 902.65,
       "currency": "TRY",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 902.65,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 902.65,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 20.99,
@@ -74747,7 +74873,7 @@
       "currentSale": {
         "price": 214.5,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 214.5,
         "saleStart": "2026-11-30",
@@ -76338,7 +76464,7 @@
       "currentSale": {
         "price": 214.5,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 257.4,
         "saleStart": "2026-11-30",
@@ -143539,14 +143665,32 @@
   },
   "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2-deluxe-edition-ps4-ps5": {
     "IN": {
-      "price": 2279,
+      "price": 1899,
       "currency": "INR",
-      "date": "2026-09-23"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1899,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2279,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1199.6,
       "currency": "TRY",
-      "date": "2026-09-23"
+      "date": "2026-09-23",
+      "currentSale": {
+        "price": 1289.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1199.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 27.99,
@@ -160001,7 +160145,7 @@
       "currentSale": {
         "price": 343.2,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 343.2,
         "saleStart": "2026-11-30",
@@ -160043,7 +160187,7 @@
       "currentSale": {
         "price": 123432,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 131146,
         "saleStart": "2026-11-30",
@@ -160087,7 +160231,7 @@
       "currentSale": {
         "price": 343.2,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 343.2,
         "saleStart": "2026-11-30",
@@ -160129,7 +160273,7 @@
       "currentSale": {
         "price": 123432,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 131146,
         "saleStart": "2026-11-30",
@@ -178503,14 +178647,32 @@
   },
   "metaphor-refantazio-guidebook-edition-ps4-ps5": {
     "IN": {
-      "price": 2664,
+      "price": 2469,
       "currency": "INR",
-      "date": "2026-07-26"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2469,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2664,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1539.6,
       "currency": "TRY",
-      "date": "2026-07-26"
+      "date": "2026-07-26",
+      "currentSale": {
+        "price": 1676.35,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1539.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 31.99,
@@ -179219,12 +179381,30 @@
     "IN": {
       "price": 3039,
       "currency": "INR",
-      "date": "2026-07-26"
+      "date": "2026-07-26",
+      "currentSale": {
+        "price": 3444,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 3039,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1719.6,
       "currency": "TRY",
-      "date": "2026-07-26"
+      "date": "2026-07-26",
+      "currentSale": {
+        "price": 2371.85,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1719.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 39.99,
@@ -234421,24 +234601,60 @@
   },
   "resident-evil-requiem-ps5": {
     "ID": {
-      "price": 707070,
+      "price": 575757,
       "currency": "IDR",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 575757,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 707070,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
-      "price": 2727,
+      "price": 2199,
       "currency": "INR",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2199,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2727,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 60.13,
+      "price": 48.96,
       "currency": "SGD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 48.96,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 60.13,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 2138.38,
+      "price": 1724.5,
       "currency": "TRY",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1724.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2138.38,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 48.99,
@@ -234446,9 +234662,18 @@
       "date": "2026-09-09"
     },
     "HK": {
-      "price": 362.6,
+      "price": 295.26,
       "currency": "HKD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 295.26,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 362.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "resident-evil-requiem-deluxe-edition-ps5": {
@@ -234608,24 +234833,60 @@
   },
   "kingdom-come-deliverance-royal-edition-ps4-ps5": {
     "ID": {
-      "price": 115800,
+      "price": 96403,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 96403,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 115800,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
-      "price": 499,
+      "price": 374,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 374,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 499,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 11.18,
+      "price": 8.38,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 8.38,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 11.18,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 349.8,
+      "price": 262.35,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 262.35,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 349.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 7.99,
@@ -234633,9 +234894,18 @@
       "date": "2026-05-27"
     },
     "HK": {
-      "price": 61.6,
+      "price": 46.2,
       "currency": "HKD",
-      "date": "2026-07-26"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 46.2,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 61.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "god-of-war-sons-of-sparta-ps5": {
@@ -234827,9 +235097,18 @@
   },
   "my-hero-academia-alls-justice-ps5": {
     "ID": {
-      "price": 585414,
+      "price": 487845,
       "currency": "IDR",
-      "date": "2026-08-25"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 487845,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 585414,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1999,
@@ -234846,9 +235125,18 @@
       }
     },
     "SG": {
-      "price": 47.94,
+      "price": 39.95,
       "currency": "SGD",
-      "date": "2026-07-14"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 39.95,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 47.94,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1499.5,
@@ -235767,12 +236055,30 @@
     "IN": {
       "price": 1279,
       "currency": "INR",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 1279,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1279,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 699.6,
       "currency": "TRY",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 699.6,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 699.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 15.99,
@@ -236135,22 +236441,58 @@
     "ID": {
       "price": 586530,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 651048,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 586530,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 3099,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 3099,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 3099,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 55.8,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 55.8,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 55.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 2138.38,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 2138.38,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2138.38,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 39.89,
@@ -236160,7 +236502,16 @@
     "HK": {
       "price": 323.76,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 323.76,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 323.76,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "rematch-ps5": {
@@ -236288,14 +236639,32 @@
   },
   "onimusha-1+2-pack-ps4": {
     "ID": {
-      "price": 240000,
+      "price": 213120,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 213120,
+        "currency": "IDR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 240000,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 27.8,
+      "price": 22.24,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 22.24,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 27.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1623,
@@ -236313,16 +236682,34 @@
       "date": "2026-06-10"
     },
     "HK": {
-      "price": 140.5,
+      "price": 112.4,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 112.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 140.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "onimusha-2-samurais-destiny-ps4": {
     "ID": {
-      "price": 185000,
+      "price": 135531,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 135531,
+        "currency": "IDR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 185000,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1248,
@@ -236330,9 +236717,18 @@
       "date": "2026-05-27"
     },
     "SG": {
-      "price": 21.6,
+      "price": 14.25,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 14.25,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 21.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 649.5,
@@ -236345,9 +236741,18 @@
       "date": "2026-05-27"
     },
     "HK": {
-      "price": 109,
+      "price": 71.94,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 71.94,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 109,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "days-gone-remastered-ps5": {
@@ -236494,22 +236899,58 @@
     "ID": {
       "price": 364980,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 432000,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 364980,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1775,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 1874,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1775,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 37.42,
       "currency": "SGD",
-      "date": "2026-09-09"
+      "date": "2026-09-09",
+      "currentSale": {
+        "price": 37.42,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 37.42,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1035.63,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 1311.75,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1035.63,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 29.39,
@@ -236519,7 +236960,16 @@
     "HK": {
       "price": 209.16,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 223.5,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 209.16,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "monster-hunter-wilds-deluxe-edition-ps5": {
@@ -237279,22 +237729,58 @@
     "ID": {
       "price": 339859,
       "currency": "IDR",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 339859,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 339859,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1499,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 1499,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1499,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 28.51,
       "currency": "SGD",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 28.51,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 28.51,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1074.5,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 1074.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1074.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 20.99,
@@ -237304,7 +237790,16 @@
     "HK": {
       "price": 167.16,
       "currency": "HKD",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 167.16,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 167.16,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "gris-+-neva-bundle-ps4-ps5": {
@@ -237407,22 +237902,58 @@
     "ID": {
       "price": 366300,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 424200,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 366300,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1847,
       "currency": "INR",
-      "date": "2026-09-09"
+      "date": "2026-09-09",
+      "currentSale": {
+        "price": 1847,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1847,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 36.07,
       "currency": "SGD",
-      "date": "2026-09-09"
+      "date": "2026-09-09",
+      "currentSale": {
+        "price": 36.07,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 36.07,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1039.17,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 1259.58,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1039.17,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 29.39,
@@ -237432,7 +237963,16 @@
     "HK": {
       "price": 210.54,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 217.56,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 210.54,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "lego-harry-potter-collection-ps5": {
@@ -237533,24 +238073,60 @@
   },
   "dead-rising-deluxe-remaster-ps5": {
     "ID": {
-      "price": 298500,
+      "price": 265068,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 265068,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 298500,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
-      "price": 1499,
+      "price": 1199,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1199,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1499,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 34.1,
+      "price": 27.28,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 27.28,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 34.1,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 1074.5,
+      "price": 859.6,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 859.6,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1074.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 24.99,
@@ -237558,21 +238134,48 @@
       "date": "2026-05-27"
     },
     "HK": {
-      "price": 194,
+      "price": 155.2,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 155.2,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 194,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "dead-rising-deluxe-remaster-deluxe-ps5": {
     "ID": {
-      "price": 429600,
+      "price": 397380,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 397380,
+        "currency": "IDR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 429600,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 49.2,
+      "price": 41,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 41,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 49.2,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 2099,
@@ -237590,9 +238193,18 @@
       "date": "2026-06-10"
     },
     "HK": {
-      "price": 274.8,
+      "price": 229,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 229,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 274.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "star-wars-jedi-cross-gen-bundle-edition-ps4-ps5": {
@@ -237695,22 +238307,58 @@
     "ID": {
       "price": 580140,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 643955,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 580140,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 2839,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 2839,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2839,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 52.73,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 52.73,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 52.73,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 2129.29,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 2129.29,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2129.29,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 39.59,
@@ -237720,7 +238368,16 @@
     "HK": {
       "price": 308.88,
       "currency": "HKD",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 308.88,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 308.88,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "harry-potter-quidditch-champions-ps4-ps5": {
@@ -238509,12 +239166,30 @@
     "ID": {
       "price": 216000,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 239760,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 216000,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
       "price": 20.46,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 20.46,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 20.46,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 899,
@@ -238534,7 +239209,16 @@
     "HK": {
       "price": 113.4,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 113.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 113.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "helldivers-2-ps5": {
@@ -239335,22 +240019,58 @@
     "ID": {
       "price": 580140,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 643955,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 580140,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 2839,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 2839,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2839,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 52.73,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 52.73,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 52.73,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 2129.29,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 2129.29,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2129.29,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 29.99,
@@ -239360,7 +240080,16 @@
     "HK": {
       "price": 308.88,
       "currency": "HKD",
-      "date": "2026-07-26"
+      "date": "2026-07-26",
+      "currentSale": {
+        "price": 308.88,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 308.88,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-ultimate-edition-ps4-ps5": {
@@ -239800,7 +240529,16 @@
     "IN": {
       "price": 799,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 799,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 799,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 13.08,
@@ -239810,7 +240548,16 @@
     "TR": {
       "price": 412.64,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 412.64,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 412.64,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 9.59,
@@ -239891,22 +240638,58 @@
     "ID": {
       "price": 149000,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 165390,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 149000,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 624,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 624,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 624,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 13.65,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 13.65,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 13.65,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 349.75,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 349.75,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 349.75,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 9.99,
@@ -239916,7 +240699,16 @@
     "HK": {
       "price": 77,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 77,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 77,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "clash-zeno-edition-ps4-ps5": {
@@ -240080,22 +240872,58 @@
     "ID": {
       "price": 225500,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 285347,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 225500,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1199,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 1253,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1199,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 24.38,
       "currency": "SGD",
-      "date": "2026-09-09"
+      "date": "2026-09-09",
+      "currentSale": {
+        "price": 24.38,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 24.38,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 699.75,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 851.07,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 699.75,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 19.79,
@@ -240105,7 +240933,16 @@
     "HK": {
       "price": 147.84,
       "currency": "HKD",
-      "date": "2026-09-09"
+      "date": "2026-09-09",
+      "currentSale": {
+        "price": 147.84,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 147.84,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "deliver-us-mars-ps4-ps5": {
@@ -240331,7 +241168,16 @@
     "IN": {
       "price": 399,
       "currency": "INR",
-      "date": "2026-10-23"
+      "date": "2026-10-23",
+      "currentSale": {
+        "price": 666,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 399,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 6.6,
@@ -240341,7 +241187,16 @@
     "TR": {
       "price": 209.88,
       "currency": "TRY",
-      "date": "2026-10-23"
+      "date": "2026-10-23",
+      "currentSale": {
+        "price": 349.8,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 209.88,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 4.79,
@@ -240636,12 +241491,30 @@
     "ID": {
       "price": 207600,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 230436,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 207600,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
       "price": 20.79,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 20.79,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 20.79,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 899,
@@ -240661,7 +241534,16 @@
     "HK": {
       "price": 116.4,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 116.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 116.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "gotham-knights-ps5": {
@@ -241234,12 +242116,30 @@
     "ID": {
       "price": 189366,
       "currency": "IDR",
-      "date": "2026-09-09"
+      "date": "2026-09-09",
+      "currentSale": {
+        "price": 189366,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 189366,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
       "price": 16.5,
       "currency": "SGD",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 16.5,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 16.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 699,
@@ -241259,29 +242159,74 @@
     "HK": {
       "price": 93.6,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 93.6,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 93.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "resident-evil-2-ps4-ps5": {
     "ID": {
       "price": 111200,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 123432,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 111200,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 312,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 499,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 312,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 11.81,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 11.81,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 11.81,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 214.5,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 279.8,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 214.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 4.99,
@@ -241291,19 +242236,46 @@
     "HK": {
       "price": 62.4,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 62.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 62.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "resident-evil-2-deluxe-edition-ps4-ps5": {
     "ID": {
       "price": 153402,
       "currency": "IDR",
-      "date": "2026-09-09"
+      "date": "2026-09-09",
+      "currentSale": {
+        "price": 153402,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 153402,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
       "price": 14.71,
       "currency": "SGD",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 14.71,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 14.71,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 599,
@@ -241323,29 +242295,74 @@
     "HK": {
       "price": 77.6,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 77.6,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 77.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "resident-evil-3-ps4-ps5": {
     "ID": {
       "price": 102800,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 114108,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 102800,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 499,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 499,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 499,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 11,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 11,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 11,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 279.8,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 279.8,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 279.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 7.99,
@@ -241355,29 +242372,74 @@
     "HK": {
       "price": 62.4,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 62.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 62.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "resident-evil-7-biohazard-ps4-ps5": {
     "ID": {
       "price": 110800,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 122988,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 110800,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 599,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 599,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 599,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 11,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 11,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 11,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 279.6,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 279.6,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 279.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 7.99,
@@ -241387,19 +242449,46 @@
     "HK": {
       "price": 62.4,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 62.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 62.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "resident-evil-7-biohazard-gold-edition-ps4-ps5": {
     "ID": {
       "price": 139000,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 154290,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 139000,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
       "price": 13.8,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 13.8,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 13.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 624,
@@ -241419,7 +242508,16 @@
     "HK": {
       "price": 78,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 78,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 78,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "sniper-elite-5-ps4-ps5": {
@@ -242112,12 +243210,30 @@
     "IN": {
       "price": 1099,
       "currency": "INR",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 1899,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1099,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 172.62,
       "currency": "TRY",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 1289.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 172.62,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 17.49,
@@ -242803,22 +243919,58 @@
     "ID": {
       "price": 432180,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 479719,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 432180,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 2099,
       "currency": "INR",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 2499,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2099,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 37.75,
       "currency": "SGD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 37.75,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 37.75,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 259.98,
       "currency": "TRY",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 309.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 259.98,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 27.99,
@@ -242828,7 +243980,16 @@
     "HK": {
       "price": 238.56,
       "currency": "HKD",
-      "date": "2026-08-11"
+      "date": "2026-08-11",
+      "currentSale": {
+        "price": 238.56,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 238.56,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "ninja-gaiden-master-collection-ps4": {
@@ -243093,22 +244254,58 @@
     "ID": {
       "price": 138500,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 153735,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 138500,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 624,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 624,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 624,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 13.75,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 13.75,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 13.75,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 349.75,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 349.75,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 349.75,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 9.99,
@@ -243118,7 +244315,16 @@
     "HK": {
       "price": 77,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 77,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 77,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "judge-eyes-wills-of-death-remastered-ps5": {
@@ -244072,7 +245278,16 @@
     "IN": {
       "price": 687,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 687,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 687,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 14,
@@ -244082,7 +245297,16 @@
     "TR": {
       "price": 437.25,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 437.25,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 437.25,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 9.99,
@@ -244382,9 +245606,18 @@
   },
   "onimusha-warlords-ps4": {
     "ID": {
-      "price": 120000,
+      "price": 106560,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 106560,
+        "currency": "IDR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 120000,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 832,
@@ -244392,9 +245625,18 @@
       "date": "2026-05-27"
     },
     "SG": {
-      "price": 14.4,
+      "price": 11.52,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 11.52,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 14.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 424.5,
@@ -244407,9 +245649,18 @@
       "date": "2026-05-27"
     },
     "HK": {
-      "price": 69,
+      "price": 55.2,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 55.2,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 69,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "borderlands-2-vr-ps4": {
@@ -244630,7 +245881,16 @@
     "IN": {
       "price": 2247,
       "currency": "INR",
-      "date": "2026-08-24"
+      "date": "2026-08-24",
+      "currentSale": {
+        "price": 2247,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2247,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 35.75,
@@ -244640,7 +245900,16 @@
     "TR": {
       "price": 944.55,
       "currency": "TRY",
-      "date": "2026-08-24"
+      "date": "2026-08-24",
+      "currentSale": {
+        "price": 944.55,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 944.55,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 26.99,
@@ -244723,12 +245992,30 @@
     "IN": {
       "price": 665,
       "currency": "INR",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 665,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 665,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 279.6,
       "currency": "TRY",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 279.6,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 279.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 7.99,
@@ -245082,7 +246369,16 @@
     "IN": {
       "price": 599,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 599,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 599,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 11.88,
@@ -245092,7 +246388,16 @@
     "TR": {
       "price": 339.6,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 339.6,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 339.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 7.99,
@@ -247703,22 +249008,58 @@
     "ID": {
       "price": 286200,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 317682,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 286200,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1499,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 1499,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1499,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 32.76,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 32.76,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 32.76,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 839.4,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 839.4,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 839.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 23.99,
@@ -247728,7 +249069,16 @@
     "HK": {
       "price": 154.8,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 154.8,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 154.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "core-keeper-ps5": {
@@ -247794,22 +249144,58 @@
     "ID": {
       "price": 402750,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 496725,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 402750,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 2247,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 2497,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2247,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 36.9,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 41,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 36.9,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1160.55,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 1289.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1160.55,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 26.99,
@@ -247819,7 +249205,16 @@
     "HK": {
       "price": 206.1,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 229,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 206.1,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "animal-well-ps5": {
@@ -248099,22 +249494,58 @@
     "ID": {
       "price": 373000,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 414030,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 373000,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
       "price": 34.11,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 34.11,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 34.11,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 2081,
       "currency": "INR",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 2081,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2081,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 874.5,
       "currency": "TRY",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 874.5,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 874.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 24.99,
@@ -248124,7 +249555,16 @@
     "HK": {
       "price": 194,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 194,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 194,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "thirsty-suitors-ps4-ps5": {
@@ -248340,22 +249780,58 @@
     "ID": {
       "price": 149820,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 166300,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 149820,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 824,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 824,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 824,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 13.38,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 13.38,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 13.38,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 577.17,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 577.17,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 577.17,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 9.89,
@@ -248365,7 +249841,16 @@
     "HK": {
       "price": 75.24,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 75.24,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 75.24,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "the-lord-of-the-rings-gollum-ps4-ps5": {
@@ -249437,22 +250922,58 @@
     "ID": {
       "price": 229600,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 254856,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 229600,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1332,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 1332,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1332,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 21.8,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 21.8,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 21.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 113.6,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 113.6,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 113.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 15.99,
@@ -249462,7 +250983,16 @@
     "HK": {
       "price": 124.8,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 124.8,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 124.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "minecraft-dungeons-ultimate-edition-ps4": {
@@ -249565,24 +251095,60 @@
   },
   "phoenix-wright-ace-attorney-trilogy-ps4": {
     "ID": {
-      "price": 143220,
+      "price": 120435,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 120435,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 143220,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 14.42,
+      "price": 10.92,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 10.92,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 14.42,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
-      "price": 824,
+      "price": 624,
       "currency": "INR",
-      "date": "2026-06-10"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 624,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 824,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 346.17,
+      "price": 262.25,
       "currency": "TRY",
-      "date": "2026-06-10"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 262.25,
+        "currency": "TRY",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 346.17,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 9.89,
@@ -249590,9 +251156,18 @@
       "date": "2026-06-10"
     },
     "HK": {
-      "price": 75.24,
+      "price": 57,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 57,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 75.24,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "stranded-sails-explorers-of-the-cursed-islands-ps4": {
@@ -250062,22 +251637,58 @@
     "ID": {
       "price": 144750,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 160672,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 144750,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 624,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 624,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 624,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 14.95,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 14.95,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 14.95,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 574.75,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 574.75,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 574.75,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 9.99,
@@ -250085,9 +251696,18 @@
       "date": "2026-05-27"
     },
     "HK": {
-      "price": 107.8,
+      "price": 77,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 77,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 107.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "11-11-memories-retold-ps4": {
@@ -251954,22 +253574,58 @@
     "ID": {
       "price": 496891,
       "currency": "IDR",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 496891,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 496891,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1994,
       "currency": "INR",
-      "date": "2026-10-23"
+      "date": "2026-10-23",
+      "currentSale": {
+        "price": 1994,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1994,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 43.46,
       "currency": "SGD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 43.46,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 43.46,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1102.15,
       "currency": "TRY",
-      "date": "2026-10-23"
+      "date": "2026-10-23",
+      "currentSale": {
+        "price": 1102.15,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1102.15,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 31.49,
@@ -251979,7 +253635,16 @@
     "HK": {
       "price": 244.3,
       "currency": "HKD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 244.3,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 244.3,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "fairy-tail-2-deluxe-ps4-ps5": {
@@ -252157,12 +253822,30 @@
     "ID": {
       "price": 128370,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 142490,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 128370,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
       "price": 12.17,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 12.17,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 12.17,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 659,
@@ -252182,19 +253865,46 @@
     "HK": {
       "price": 75.24,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 75.24,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 75.24,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "monster-hunter-stories-2-wings-of-ruin-ps4": {
     "ID": {
       "price": 144022,
       "currency": "IDR",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 144022,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 144022,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
       "price": 12.47,
       "currency": "SGD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 12.47,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 12.47,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 624,
@@ -252214,14 +253924,32 @@
     "HK": {
       "price": 74.5,
       "currency": "HKD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 74.5,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 74.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "monster-hunter-stories-2-wings-of-ruin-deluxe-edition-ps4": {
     "ID": {
       "price": 216117,
       "currency": "IDR",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 216117,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 216117,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 948,
@@ -252231,7 +253959,16 @@
     "SG": {
       "price": 18.27,
       "currency": "SGD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 18.27,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 18.27,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 644.7,
@@ -252246,19 +253983,46 @@
     "HK": {
       "price": 113.4,
       "currency": "HKD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 113.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 113.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "monster-hunter-stories-collection-ps4": {
     "ID": {
       "price": 216172,
       "currency": "IDR",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 216172,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 216172,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
       "price": 18.47,
       "currency": "SGD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 18.47,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 18.47,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 949,
@@ -252278,14 +254042,32 @@
     "HK": {
       "price": 112,
       "currency": "HKD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 112,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 112,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "monster-hunter-stories-deluxe-collection-ps4": {
     "ID": {
       "price": 282828,
       "currency": "IDR",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 282828,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 282828,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1231,
@@ -252295,7 +254077,16 @@
     "SG": {
       "price": 24.05,
       "currency": "SGD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 24.05,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 24.05,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 839.72,
@@ -252310,7 +254101,16 @@
     "HK": {
       "price": 145.04,
       "currency": "HKD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 145.04,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 145.04,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "shin-megami-tensei-v-vengeance-deluxe-edition-ps4-ps5": {
@@ -252947,14 +254747,32 @@
       "date": "2026-05-27"
     },
     "IN": {
-      "price": 1236,
+      "price": 936,
       "currency": "INR",
-      "date": "2026-06-10"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 936,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1236,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 851.07,
+      "price": 644.75,
       "currency": "TRY",
-      "date": "2026-06-10"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 644.75,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 851.07,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 19.79,
@@ -252974,9 +254792,18 @@
       "date": "2026-05-27"
     },
     "IN": {
-      "price": 799,
+      "price": 624,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 624,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 799,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 17.6,
@@ -252984,9 +254811,18 @@
       "date": "2026-05-27"
     },
     "TR": {
-      "price": 559.68,
+      "price": 437.25,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 437.25,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 559.68,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 12.79,
@@ -253006,9 +254842,18 @@
       "date": "2026-05-27"
     },
     "IN": {
-      "price": 799,
+      "price": 624,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 624,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 799,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 17.6,
@@ -253016,9 +254861,18 @@
       "date": "2026-05-27"
     },
     "TR": {
-      "price": 559.68,
+      "price": 437.25,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 437.25,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 559.68,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 12.79,
@@ -263148,22 +265002,58 @@
     "ID": {
       "price": 481000,
       "currency": "IDR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 533910,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 481000,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 2274,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 2274,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2274,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 55.64,
       "currency": "SGD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 55.64,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 55.64,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1676.35,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 1676.35,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1676.35,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 38.99,
@@ -263173,7 +265063,16 @@
     "HK": {
       "price": 278.2,
       "currency": "HKD",
-      "date": "2026-07-26"
+      "date": "2026-07-26",
+      "currentSale": {
+        "price": 278.2,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 278.2,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "capcom-fighting-collection-1-+-2-bundle-ps4": {
@@ -263308,7 +265207,16 @@
     "ID": {
       "price": 217560,
       "currency": "IDR",
-      "date": "2026-10-16"
+      "date": "2026-10-16",
+      "currentSale": {
+        "price": 271950,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 217560,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 999,
@@ -263327,7 +265235,16 @@
     "SG": {
       "price": 22.8,
       "currency": "SGD",
-      "date": "2026-10-16"
+      "date": "2026-10-16",
+      "currentSale": {
+        "price": 28.5,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 22.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 699.6,
@@ -263360,7 +265277,16 @@
     "HK": {
       "price": 115.2,
       "currency": "HKD",
-      "date": "2026-10-16"
+      "date": "2026-10-16",
+      "currentSale": {
+        "price": 144,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 115.2,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "capcom-fighting-collection-ps4": {
@@ -265232,7 +267158,7 @@
       "currentSale": {
         "price": 92574,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 97300,
         "saleStart": "2026-11-30",
@@ -265274,7 +267200,7 @@
       "currentSale": {
         "price": 257.4,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 278.85,
         "saleStart": "2026-11-30",
@@ -266366,7 +268292,7 @@
       "currentSale": {
         "price": 92574,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 92574,
         "saleStart": "2026-11-30",
@@ -266408,7 +268334,7 @@
       "currentSale": {
         "price": 257.4,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 257.4,
         "saleStart": "2026-11-30",
@@ -267130,7 +269056,7 @@
       "currentSale": {
         "price": 235.95,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 257.4,
         "saleStart": "2026-11-30",
@@ -267302,7 +269228,7 @@
       "currentSale": {
         "price": 235.95,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 257.4,
         "saleStart": "2026-11-30",
@@ -271588,7 +273514,7 @@
       "currentSale": {
         "price": 150.15,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 171.6,
         "saleStart": "2026-11-30",
@@ -303640,7 +305566,7 @@
       "currentSale": {
         "price": 128.7,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 214.5,
         "saleStart": "2026-11-30",
@@ -312036,22 +313962,58 @@
     "ID": {
       "price": 443556,
       "currency": "IDR",
-      "date": "2026-09-23"
+      "date": "2026-09-23",
+      "currentSale": {
+        "price": 443556,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 443556,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1919,
       "currency": "INR",
-      "date": "2026-09-23"
+      "date": "2026-09-23",
+      "currentSale": {
+        "price": 1919,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1919,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 39.89,
       "currency": "SGD",
-      "date": "2026-09-23"
+      "date": "2026-09-23",
+      "currentSale": {
+        "price": 39.89,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 39.89,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1379.6,
       "currency": "TRY",
-      "date": "2026-09-23"
+      "date": "2026-09-23",
+      "currentSale": {
+        "price": 1379.6,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1379.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 27.99,
@@ -312061,7 +314023,16 @@
     "HK": {
       "price": 227.2,
       "currency": "HKD",
-      "date": "2026-09-23"
+      "date": "2026-09-23",
+      "currentSale": {
+        "price": 227.2,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 227.2,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "xtreme-drift-racing-simulator-ps5": {
@@ -317896,12 +319867,30 @@
     "IN": {
       "price": 1049,
       "currency": "INR",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 1049,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1049,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 773.7,
       "currency": "TRY",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 773.7,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 773.7,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 14.99,
@@ -318967,12 +320956,30 @@
     "IN": {
       "price": 299,
       "currency": "INR",
-      "date": "2026-08-24"
+      "date": "2026-08-24",
+      "currentSale": {
+        "price": 299,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 299,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 157.35,
       "currency": "TRY",
-      "date": "2026-08-24"
+      "date": "2026-08-24",
+      "currentSale": {
+        "price": 157.35,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 157.35,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 4.49,
@@ -319287,12 +321294,30 @@
     "IN": {
       "price": 599,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 599,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 599,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 349.8,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 349.8,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 349.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     }
   },
   "outcast-second-contact-deluxe-edition-ps4": {
@@ -319479,12 +321504,30 @@
     "IN": {
       "price": 312,
       "currency": "INR",
-      "date": "2026-08-24"
+      "date": "2026-08-24",
+      "currentSale": {
+        "price": 411,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 312,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 131.25,
       "currency": "TRY",
-      "date": "2026-08-24"
+      "date": "2026-08-24",
+      "currentSale": {
+        "price": 173.25,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 131.25,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 4.99,
@@ -319803,12 +321846,30 @@
     "IN": {
       "price": 374,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 374,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 374,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 174.75,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 174.75,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 174.75,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 4.99,
@@ -319820,12 +321881,30 @@
     "IN": {
       "price": 416,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 416,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 416,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 174.75,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 174.75,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 174.75,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 4.99,
@@ -320068,12 +322147,30 @@
     "IN": {
       "price": 411,
       "currency": "INR",
-      "date": "2026-08-24"
+      "date": "2026-08-24",
+      "currentSale": {
+        "price": 411,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 411,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 173.25,
       "currency": "TRY",
-      "date": "2026-08-24"
+      "date": "2026-08-24",
+      "currentSale": {
+        "price": 173.25,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 173.25,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 4.94,
@@ -320618,14 +322715,32 @@
   },
   "spyro-+-crash-remastered-game-bundle-ps4": {
     "IN": {
-      "price": 1749,
+      "price": 1249,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1249,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1749,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 1189.65,
+      "price": 849.75,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 849.75,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1189.65,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     }
   },
   "sniper-elite-4-ps4": {
@@ -363626,7 +365741,7 @@
       "currentSale": {
         "price": 257.4,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 300.3,
         "saleStart": "2026-11-30",
@@ -373351,7 +375466,7 @@
       "currentSale": {
         "price": 107.25,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 107.25,
         "saleStart": "2026-11-30",
@@ -383141,24 +385256,60 @@
   },
   "cairn-deluxe-edition-ps5": {
     "ID": {
-      "price": 383200,
+      "price": 361549,
       "currency": "IDR",
-      "date": "2026-06-10"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 361549,
+        "currency": "IDR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 383200,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
-      "price": 2310,
+      "price": 2094,
       "currency": "INR",
-      "date": "2026-08-25"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2094,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2310,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 36.6,
+      "price": 33.18,
       "currency": "SGD",
-      "date": "2026-08-25"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 33.18,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 36.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 1192.5,
+      "price": 1081.2,
       "currency": "TRY",
-      "date": "2026-08-26"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1081.2,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1192.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 27.74,
@@ -383166,9 +385317,18 @@
       "date": "2026-08-27"
     },
     "HK": {
-      "price": 201,
+      "price": 182.24,
       "currency": "HKD",
-      "date": "2026-08-25"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 182.24,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 201,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "fallen-legion-revenants-ps5": {
@@ -386612,7 +388772,7 @@
       "currentSale": {
         "price": 171.6,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 214.5,
         "saleStart": "2026-11-30",
@@ -395086,7 +397246,7 @@
       "currentSale": {
         "price": 214.5,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 349.5,
         "saleStart": "2026-11-30",
@@ -401674,7 +403834,7 @@
       "currentSale": {
         "price": 171.6,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 171.6,
         "saleStart": "2026-11-30",
@@ -411002,22 +413162,58 @@
     "ID": {
       "price": 432180,
       "currency": "IDR",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 479719,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 432180,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 2499,
       "currency": "INR",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 2499,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2499,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 41.11,
       "currency": "SGD",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 41.11,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 41.11,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 309.5,
       "currency": "TRY",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 309.5,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 309.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 17.49,
@@ -411025,9 +413221,18 @@
       "date": "2026-10-07"
     },
     "HK": {
-      "price": 284,
+      "price": 238.56,
       "currency": "HKD",
-      "date": "2026-10-07"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 238.56,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 284,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "worms-rumble-ps4-ps5": {
@@ -428763,12 +430968,30 @@
     "IN": {
       "price": 665,
       "currency": "INR",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 665,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 665,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 279.6,
       "currency": "TRY",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 279.6,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 279.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 7.99,
@@ -447207,12 +449430,30 @@
     "IN": {
       "price": 1874,
       "currency": "INR",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 1874,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1874,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1311.75,
       "currency": "TRY",
-      "date": "2026-10-23"
+      "date": "2026-10-23",
+      "currentSale": {
+        "price": 1311.75,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1311.75,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 29.99,
@@ -447222,17 +449463,44 @@
     "SG": {
       "price": 41.94,
       "currency": "SGD",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 41.94,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 41.94,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "ID": {
       "price": 482017,
       "currency": "IDR",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 482017,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 482017,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "HK": {
       "price": 231,
       "currency": "HKD",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 231,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 231,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "submersed-2-the-hive-ps4": {
@@ -452964,24 +455232,60 @@
   },
   "monster-hunter-stories-3-twisted-reflection-ps5": {
     "ID": {
-      "price": 707070,
+      "price": 555555,
       "currency": "IDR",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 555555,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 707070,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
-      "price": 3079,
+      "price": 2419,
       "currency": "INR",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2419,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 3079,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 60.13,
+      "price": 47.24,
       "currency": "SGD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 47.24,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 60.13,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 2099.3,
+      "price": 1649.45,
       "currency": "TRY",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1649.45,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2099.3,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 48.99,
@@ -452989,31 +455293,76 @@
       "date": "2026-09-09"
     },
     "HK": {
-      "price": 362.6,
+      "price": 284.9,
       "currency": "HKD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 284.9,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 362.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "monster-hunter-stories-3-twisted-reflection-deluxe-edition-ps5": {
     "ID": {
-      "price": 863735,
+      "price": 719779,
       "currency": "IDR",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 719779,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 863735,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
-      "price": 3761,
+      "price": 3134,
       "currency": "INR",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3134,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 3761,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 73.19,
+      "price": 60.99,
       "currency": "SGD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 60.99,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 73.19,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 2540.34,
+      "price": 2116.95,
       "currency": "TRY",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2116.95,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2540.34,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 59.39,
@@ -453021,16 +455370,34 @@
       "date": "2026-09-09"
     },
     "HK": {
-      "price": 440.88,
+      "price": 367.4,
       "currency": "HKD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 367.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 440.88,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "monster-hunter-stories-3-twisted-reflection-premium-deluxe-edition-ps5": {
     "ID": {
-      "price": 1009323,
+      "price": 865134,
       "currency": "IDR",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 865134,
+        "currency": "IDR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1009323,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 4479,
@@ -453038,9 +455405,18 @@
       "date": "2026-09-23"
     },
     "SG": {
-      "price": 86.03,
+      "price": 73.74,
       "currency": "SGD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 73.74,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 86.03,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 3009.3,
@@ -453053,9 +455429,18 @@
       "date": "2026-09-23"
     },
     "HK": {
-      "price": 523.6,
+      "price": 448.8,
       "currency": "HKD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 448.8,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 523.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "f1-manager-2024-ps4-ps5": {
@@ -455647,14 +458032,32 @@
       "date": "2026-07-01"
     },
     "IN": {
-      "price": 1872,
+      "price": 1498,
       "currency": "INR",
-      "date": "2026-07-02"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1498,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1872,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 1311.75,
+      "price": 1049.4,
       "currency": "TRY",
-      "date": "2026-07-02"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1049.4,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1311.75,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 29.99,
@@ -458578,7 +460981,7 @@
       "currentSale": {
         "price": 214.5,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 214.5,
         "saleStart": "2026-11-30",
@@ -460186,17 +462589,44 @@
     "SG": {
       "price": 33.95,
       "currency": "SGD",
-      "date": "2026-07-01"
+      "date": "2026-07-01",
+      "currentSale": {
+        "price": 40.74,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 33.95,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 1799,
       "currency": "INR",
-      "date": "2026-07-02"
+      "date": "2026-07-02",
+      "currentSale": {
+        "price": 1799,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1799,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1049.4,
       "currency": "TRY",
-      "date": "2026-07-02"
+      "date": "2026-07-02",
+      "currentSale": {
+        "price": 1049.4,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1049.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 29.99,
@@ -460206,12 +462636,30 @@
     "ID": {
       "price": 485514,
       "currency": "IDR",
-      "date": "2026-08-25"
+      "date": "2026-08-25",
+      "currentSale": {
+        "price": 485514,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 485514,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "HK": {
       "price": 238.8,
       "currency": "HKD",
-      "date": "2026-08-25"
+      "date": "2026-08-25",
+      "currentSale": {
+        "price": 238.8,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 238.8,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "desperados-iii-ps4": {
@@ -460634,17 +463082,44 @@
     "SG": {
       "price": 13.57,
       "currency": "SGD",
-      "date": "2026-07-01"
+      "date": "2026-07-01",
+      "currentSale": {
+        "price": 13.57,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 13.57,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 374,
       "currency": "INR",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 749,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 374,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 212.25,
       "currency": "TRY",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 424.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 212.25,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 9.99,
@@ -460654,12 +463129,30 @@
     "ID": {
       "price": 154845,
       "currency": "IDR",
-      "date": "2026-08-25"
+      "date": "2026-08-25",
+      "currentSale": {
+        "price": 154845,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 154845,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "HK": {
       "price": 74,
       "currency": "HKD",
-      "date": "2026-08-25"
+      "date": "2026-08-25",
+      "currentSale": {
+        "price": 74,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 74,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "new-gundam-breaker-ps4": {
@@ -461608,7 +464101,7 @@
       "currentSale": {
         "price": 235.95,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 278.85,
         "saleStart": "2026-11-30",
@@ -491359,17 +493852,44 @@
     "IN": {
       "price": 2399,
       "currency": "INR",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 2399,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2399,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 49.4,
       "currency": "SGD",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 49.4,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 49.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1724.5,
       "currency": "TRY",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 1724.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1724.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 34.99,
@@ -491379,14 +493899,46 @@
     "HK": {
       "price": 284.5,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-07-19",
+      "currentSale": {
+        "price": 284.5,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 284.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    },
+    "ID": {
+      "price": 554445,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 554445,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "armored-core-vi-fires-of-rubicon-ps4-ps5": {
     "IN": {
       "price": 1999,
       "currency": "INR",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 1999,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1999,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 40.32,
@@ -491396,7 +493948,16 @@
     "TR": {
       "price": 1499.5,
       "currency": "TRY",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 1499.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1499.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 29.99,
@@ -494958,9 +497519,18 @@
       "date": "2026-11-16"
     },
     "SG": {
-      "price": 23.92,
+      "price": 14.95,
       "currency": "SGD",
-      "date": "2026-07-14"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 14.95,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 23.92,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 844.35,
@@ -494973,14 +497543,32 @@
       "date": "2026-11-16"
     },
     "HK": {
-      "price": 143.2,
+      "price": 89.5,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 89.5,
+        "currency": "HKD",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 143.2,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "ID": {
-      "price": 354312,
+      "price": 221445,
       "currency": "IDR",
-      "date": "2026-10-07"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 221445,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 354312,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "decollate-decoration-ps4-ps5": {
@@ -497017,7 +499605,7 @@
       "currentSale": {
         "price": 128.7,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 171.6,
         "saleStart": "2026-11-30",
@@ -497552,7 +500140,7 @@
       "currentSale": {
         "price": 128.7,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 171.6,
         "saleStart": "2026-11-30",
@@ -500626,7 +503214,7 @@
       "currentSale": {
         "price": 171.6,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 171.6,
         "saleStart": "2026-11-30",
@@ -503882,19 +506470,46 @@
   },
   "saros-deluxe-edition-ps5": {
     "IN": {
-      "price": 4311,
+      "price": 3695,
       "currency": "INR",
-      "date": "2026-07-14"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3695,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 4311,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 80.17,
+      "price": 66.27,
       "currency": "SGD",
-      "date": "2026-07-14"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 66.27,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 80.17,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 2963.73,
+      "price": 2540.34,
       "currency": "TRY",
-      "date": "2026-07-14"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2540.34,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2963.73,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 59.99,
@@ -503902,14 +506517,32 @@
       "date": "2026-07-15"
     },
     "HK": {
-      "price": 471,
+      "price": 389.36,
       "currency": "HKD",
-      "date": "2026-07-19"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 389.36,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 471,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "ID": {
-      "price": 973192,
+      "price": 804505,
       "currency": "IDR",
-      "date": "2026-08-25"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 804505,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 973192,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     }
   },
   "neverawake-ps4-ps5": {
@@ -509295,7 +511928,7 @@
       "currentSale": {
         "price": 300.3,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 300.3,
         "saleStart": "2026-11-30",
@@ -528665,9 +531298,18 @@
       "date": "2026-08-24"
     },
     "IN": {
-      "price": 2997,
+      "price": 2247,
       "currency": "INR",
-      "date": "2026-08-24"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2247,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2997,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 59.34,
@@ -528675,9 +531317,18 @@
       "date": "2026-08-24"
     },
     "TR": {
-      "price": 2069.4,
+      "price": 1552.05,
       "currency": "TRY",
-      "date": "2026-08-24"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1552.05,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2069.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 358.8,
@@ -528753,7 +531404,16 @@
     "IN": {
       "price": 1874,
       "currency": "INR",
-      "date": "2026-08-24"
+      "date": "2026-08-24",
+      "currentSale": {
+        "price": 1874,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1874,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 37.42,
@@ -528763,7 +531423,16 @@
     "TR": {
       "price": 1311.75,
       "currency": "TRY",
-      "date": "2026-08-24"
+      "date": "2026-08-24",
+      "currentSale": {
+        "price": 1311.75,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1311.75,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 223.5,
@@ -535159,27 +537828,72 @@
     "ID": {
       "price": 626595,
       "currency": "IDR",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 626595,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 626595,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 2399,
       "currency": "INR",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 2399,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2399,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 56.85,
       "currency": "SGD",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 56.85,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 56.85,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1724.5,
       "currency": "TRY",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 1724.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1724.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 264,
       "currency": "HKD",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 264,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 264,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "US": {
       "price": 39.99,
@@ -535221,29 +537935,74 @@
   },
   "pragmata-ps5": {
     "ID": {
-      "price": 691752,
+      "price": 570695,
       "currency": "IDR",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 570695,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 691752,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
-      "price": 3039,
+      "price": 2507,
       "currency": "INR",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2507,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 3039,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 59.12,
+      "price": 48.77,
       "currency": "SGD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 48.77,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 59.12,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 2063.2,
+      "price": 1702.14,
       "currency": "TRY",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1702.14,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2063.2,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "HK": {
-      "price": 358.4,
+      "price": 295.68,
       "currency": "HKD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 295.68,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 358.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "US": {
       "price": 47.99,
@@ -535253,9 +538012,18 @@
   },
   "pragmata-deluxe-edition-ps5": {
     "ID": {
-      "price": 808080,
+      "price": 676767,
       "currency": "IDR",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 676767,
+        "currency": "IDR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 808080,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 3519,
@@ -535263,9 +538031,18 @@
       "date": "2026-09-09"
     },
     "SG": {
-      "price": 68.72,
+      "price": 57.55,
       "currency": "SGD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 57.55,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 68.72,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 2399.2,
@@ -535273,9 +538050,18 @@
       "date": "2026-09-09"
     },
     "HK": {
-      "price": 414.4,
+      "price": 347.06,
       "currency": "HKD",
-      "date": "2026-09-09"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 347.06,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 414.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "US": {
       "price": 55.99,
@@ -535608,7 +538394,7 @@
       "currentSale": {
         "price": 108003,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 123432,
         "saleStart": "2026-11-30",
@@ -535664,7 +538450,7 @@
       "currentSale": {
         "price": 300.3,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 343.2,
         "saleStart": "2026-11-30",
@@ -540299,7 +543085,7 @@
       "currentSale": {
         "price": 100288,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 108003,
         "saleStart": "2026-11-30",
@@ -545807,7 +548593,7 @@
       "currentSale": {
         "price": 108003,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 115717,
         "saleStart": "2026-11-30",
@@ -545849,7 +548635,7 @@
       "currentSale": {
         "price": 300.3,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 321.75,
         "saleStart": "2026-11-30",
@@ -546859,7 +549645,7 @@
       "currentSale": {
         "price": 123432,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 131146,
         "saleStart": "2026-11-30",
@@ -546901,7 +549687,7 @@
       "currentSale": {
         "price": 343.2,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 364.65,
         "saleStart": "2026-11-30",
@@ -547116,29 +549902,74 @@
   },
   "mouse-pi-for-hire-ps5": {
     "ID": {
-      "price": 380952,
+      "price": 357142,
       "currency": "IDR",
-      "date": "2026-10-07"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 357142,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 380952,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
-      "price": 1599,
+      "price": 1499,
       "currency": "INR",
-      "date": "2026-10-07"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1499,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1599,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 34.14,
+      "price": 32.01,
       "currency": "SGD",
-      "date": "2026-10-07"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 32.01,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 34.14,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 1039.2,
+      "price": 974.25,
       "currency": "TRY",
-      "date": "2026-10-07"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 974.25,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1039.2,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "HK": {
-      "price": 190.4,
+      "price": 178.5,
       "currency": "HKD",
-      "date": "2026-10-07"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 178.5,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 190.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "US": {
       "price": 23.99,
@@ -547933,7 +550764,7 @@
       "currentSale": {
         "price": 108003,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 123432,
         "saleStart": "2026-11-30",
@@ -547975,7 +550806,7 @@
       "currentSale": {
         "price": 300.3,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 343.2,
         "saleStart": "2026-11-30",
@@ -550194,7 +553025,7 @@
       "currentSale": {
         "price": 193.05,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 193.05,
         "saleStart": "2026-11-30",
@@ -550280,7 +553111,7 @@
       "currentSale": {
         "price": 193.05,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 193.05,
         "saleStart": "2026-11-30",
@@ -551490,27 +554321,72 @@
     "ID": {
       "price": 149250,
       "currency": "IDR",
-      "date": "2026-10-07"
+      "date": "2026-10-07",
+      "currentSale": {
+        "price": 149250,
+        "currency": "IDR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 149250,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 824,
       "currency": "INR",
-      "date": "2026-10-07"
+      "date": "2026-10-07",
+      "currentSale": {
+        "price": 824,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 824,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 15,
       "currency": "SGD",
-      "date": "2026-10-07"
+      "date": "2026-10-07",
+      "currentSale": {
+        "price": 15,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 15,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 524.25,
       "currency": "TRY",
-      "date": "2026-10-07"
+      "date": "2026-10-07",
+      "currentSale": {
+        "price": 524.25,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 524.25,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 88.5,
       "currency": "HKD",
-      "date": "2026-10-07"
+      "date": "2026-10-07",
+      "currentSale": {
+        "price": 88.5,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 88.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "US": {
       "price": 14.99,
@@ -551655,17 +554531,44 @@
     "ID": {
       "price": 71500,
       "currency": "IDR",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 71500,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 71500,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "SG": {
       "price": 6.15,
       "currency": "SGD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 6.15,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 6.15,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     },
     "HK": {
       "price": 37.5,
       "currency": "HKD",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 37.5,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 37.5,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
     }
   },
   "vengeance-of-mr-peppermint-ps5": {
@@ -553035,7 +555938,7 @@
       "currentSale": {
         "price": 257.4,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 321.75,
         "saleStart": "2026-11-30",
@@ -554635,7 +557538,7 @@
       "currentSale": {
         "price": 123432,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 131146,
         "saleStart": "2026-11-30",
@@ -554677,7 +557580,7 @@
       "currentSale": {
         "price": 343.2,
         "currency": "TRY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 364.65,
         "saleStart": "2026-11-30",
@@ -559755,27 +562658,72 @@
     "ID": {
       "price": 776223,
       "currency": "IDR",
-      "date": "2026-11-02"
+      "date": "2026-11-02",
+      "currentSale": {
+        "price": 776223,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 776223,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 4078,
       "currency": "INR",
-      "date": "2026-11-02"
+      "date": "2026-11-02",
+      "currentSale": {
+        "price": 4078,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 4078,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 62.93,
       "currency": "SGD",
-      "date": "2026-11-02"
+      "date": "2026-11-02",
+      "currentSale": {
+        "price": 62.93,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 62.93,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 2099.3,
       "currency": "TRY",
-      "date": "2026-11-02"
+      "date": "2026-11-02",
+      "currentSale": {
+        "price": 2099.3,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2099.3,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 397.6,
       "currency": "HKD",
-      "date": "2026-11-02"
+      "date": "2026-11-02",
+      "currentSale": {
+        "price": 397.6,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 397.6,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "US": {
       "price": 48.99,
@@ -559787,27 +562735,72 @@
     "ID": {
       "price": 736152,
       "currency": "IDR",
-      "date": "2026-11-03"
+      "date": "2026-11-03",
+      "currentSale": {
+        "price": 736152,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 736152,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 3199,
       "currency": "INR",
-      "date": "2026-11-03"
+      "date": "2026-11-03",
+      "currentSale": {
+        "price": 3199,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 3199,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 61.52,
       "currency": "SGD",
-      "date": "2026-11-03"
+      "date": "2026-11-03",
+      "currentSale": {
+        "price": 61.52,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 61.52,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 2399.2,
       "currency": "TRY",
-      "date": "2026-11-03"
+      "date": "2026-11-03",
+      "currentSale": {
+        "price": 2399.2,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2399.2,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 318.4,
       "currency": "HKD",
-      "date": "2026-11-03"
+      "date": "2026-11-03",
+      "currentSale": {
+        "price": 318.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 318.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "US": {
       "price": 55.99,
@@ -559849,19 +562842,74 @@
   },
   "ace-combat-8-wings-of-theve-deluxe-edition-ps5": {
     "ID": {
-      "price": 1319956,
+      "price": 1164667,
       "currency": "IDR",
-      "date": "2026-11-04"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1164667,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1319956,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "SG": {
-      "price": 93.41,
+      "price": 82.42,
       "currency": "SGD",
-      "date": "2026-11-04"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 82.42,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 93.41,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "HK": {
-      "price": 551.65,
+      "price": 486.75,
       "currency": "HKD",
-      "date": "2026-11-04"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 486.75,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 551.65,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 4479,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 4479,
+        "currency": "INR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 3009.3,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3009.3,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     }
   },
   "tom-clancys-the-division-2-elite-edition-ps4": {
@@ -560156,27 +563204,72 @@
     "ID": {
       "price": 1064800,
       "currency": "IDR",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 1064800,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1064800,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "IN": {
       "price": 3839,
       "currency": "INR",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 3839,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 3839,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 87.92,
       "currency": "SGD",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 87.92,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 87.92,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "TR": {
       "price": 2759.2,
       "currency": "TRY",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 2759.2,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2759.2,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 479.2,
       "currency": "HKD",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "currentSale": {
+        "price": 479.2,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 479.2,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
     },
     "US": {
       "price": 63.99,
@@ -563963,7 +567056,7 @@
       "currentSale": {
         "price": 123432,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 123432,
         "saleStart": "2026-11-30",
@@ -570609,7 +573702,7 @@
       "currentSale": {
         "price": 115717,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 115717,
         "saleStart": "2026-11-30",
@@ -570651,7 +573744,7 @@
       "currentSale": {
         "price": 321.75,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 321.75,
         "saleStart": "2026-11-30",
@@ -574593,7 +577686,7 @@
       "currentSale": {
         "price": 171.6,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 171.6,
         "saleStart": "2026-11-30",
@@ -574679,7 +577772,7 @@
       "currentSale": {
         "price": 171.6,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 171.6,
         "saleStart": "2026-11-30",
@@ -574765,7 +577858,7 @@
       "currentSale": {
         "price": 171.6,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 171.6,
         "saleStart": "2026-11-30",
@@ -575197,7 +578290,7 @@
       "currentSale": {
         "price": 123432,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 123432,
         "saleStart": "2026-11-30",
@@ -575239,7 +578332,7 @@
       "currentSale": {
         "price": 343.2,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 343.2,
         "saleStart": "2026-11-30",
@@ -575283,7 +578376,7 @@
       "currentSale": {
         "price": 123432,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 123432,
         "saleStart": "2026-11-30",
@@ -575325,7 +578418,7 @@
       "currentSale": {
         "price": 343.2,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 343.2,
         "saleStart": "2026-11-30",
@@ -579127,7 +582220,7 @@
       "currentSale": {
         "price": 123432,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 123432,
         "saleStart": "2026-11-30",
@@ -579169,7 +582262,7 @@
       "currentSale": {
         "price": 343.2,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 343.2,
         "saleStart": "2026-11-30",
@@ -582125,7 +585218,7 @@
       "currentSale": {
         "price": 100288,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 100288,
         "saleStart": "2026-11-30",
@@ -582153,7 +585246,7 @@
       "currentSale": {
         "price": 278.85,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 278.85,
         "saleStart": "2026-11-30",
@@ -587299,7 +590392,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 776223,
         "saleStart": "2026-12-07",
-        "saleEnd": "2026-12-21T14:59:00.000Z"
+        "saleEnd": "2026-12-14T14:59:00.000Z"
       }
     },
     "IN": {
@@ -587313,7 +590406,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 3359,
         "saleStart": "2026-12-07",
-        "saleEnd": "2026-12-21T23:59:00.000Z"
+        "saleEnd": "2026-12-14T23:59:00.000Z"
       }
     },
     "SG": {
@@ -587327,7 +590420,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 78.37,
         "saleStart": "2026-12-07",
-        "saleEnd": "2026-12-21T14:59:00.000Z"
+        "saleEnd": "2026-12-14T14:59:00.000Z"
       }
     },
     "TR": {
@@ -587341,7 +590434,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1504.3,
         "saleStart": "2026-12-07",
-        "saleEnd": "2026-12-21T23:59:00.000Z"
+        "saleEnd": "2026-12-14T23:59:00.000Z"
       }
     },
     "HK": {
@@ -587355,7 +590448,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 397.6,
         "saleStart": "2026-12-07",
-        "saleEnd": "2026-12-21T14:59:00.000Z"
+        "saleEnd": "2026-12-14T14:59:00.000Z"
       }
     },
     "US": {
@@ -587370,6 +590463,1002 @@
         "historicPrice": 55.99,
         "saleStart": "2026-12-07",
         "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
+    }
+  },
+  "metro-2033-redux-ps4-ps5": {
+    "ID": {
+      "price": 30969,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 30969,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 166,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 166,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    },
+    "SG": {
+      "price": 2.59,
+      "currency": "SGD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2.59,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 84.9,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 84.9,
+        "currency": "TRY",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    },
+    "HK": {
+      "price": 14.8,
+      "currency": "HKD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 14.8,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    }
+  },
+  "metro-last-light-redux-ps4-ps5": {
+    "ID": {
+      "price": 30969,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 30969,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 166,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 166,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    },
+    "SG": {
+      "price": 2.59,
+      "currency": "SGD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2.59,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 84.9,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 84.9,
+        "currency": "TRY",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    },
+    "HK": {
+      "price": 14.8,
+      "currency": "HKD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 14.8,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    }
+  },
+  "valor-mortis-deluxe-edition-ps5": {
+    "ID": {
+      "price": 523642,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 523642,
+        "currency": "IDR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 3746,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3746,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    },
+    "SG": {
+      "price": 57.22,
+      "currency": "SGD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 57.22,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 1934.25,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1934.25,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    },
+    "HK": {
+      "price": 298.5,
+      "currency": "HKD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 298.5,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    }
+  },
+  "mina-the-hollower-ps5": {
+    "ID": {
+      "price": 138861,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 138861,
+        "currency": "IDR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 1573,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1573,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    },
+    "SG": {
+      "price": 17.01,
+      "currency": "SGD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 17.01,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 811.8,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 811.8,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    },
+    "HK": {
+      "price": 97.2,
+      "currency": "HKD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 97.2,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    }
+  },
+  "silver-pines-ps5": {
+    "ID": {
+      "price": 309912,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 309912,
+        "currency": "IDR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 1664,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1664,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    },
+    "SG": {
+      "price": 28.43,
+      "currency": "SGD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 28.43,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 863.2,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 863.2,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    },
+    "HK": {
+      "price": 158.4,
+      "currency": "HKD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 158.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T14:59:00.000Z"
+      }
+    }
+  },
+  "bioshock-2-legacy-edition-ps4": {
+    "ID": {
+      "price": 27200,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 27200,
+        "currency": "IDR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 239,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 239,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "SG": {
+      "price": 4,
+      "currency": "SGD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 4,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 175.8,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 175.8,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "US": {
+      "price": 3.99,
+      "currency": "USD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
+    },
+    "HK": {
+      "price": 31,
+      "currency": "HKD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 31,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    }
+  },
+  "bioshock-infinite-legacy-edition-ps4": {
+    "ID": {
+      "price": 47600,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 47600,
+        "currency": "IDR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 419,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 419,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "SG": {
+      "price": 7,
+      "currency": "SGD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 7,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 307.65,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 307.65,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "US": {
+      "price": 6.99,
+      "currency": "USD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 6.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
+    },
+    "HK": {
+      "price": 54.25,
+      "currency": "HKD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 54.25,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    }
+  },
+  "bioshock-legacy-edition-ps4": {
+    "ID": {
+      "price": 47600,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 47600,
+        "currency": "IDR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 419,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 419,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "SG": {
+      "price": 7,
+      "currency": "SGD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 7,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 307.65,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 307.65,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "US": {
+      "price": 6.99,
+      "currency": "USD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 6.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
+    },
+    "HK": {
+      "price": 54.25,
+      "currency": "HKD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 54.25,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    }
+  },
+  "onimusha-way-of-the-sword-ps5": {
+    "ID": {
+      "price": 808000,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 808000,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 3079,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3079,
+        "currency": "INR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "SG": {
+      "price": 68.72,
+      "currency": "SGD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 68.72,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 2414.3,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2414.3,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "HK": {
+      "price": 414.4,
+      "currency": "HKD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 414.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    }
+  },
+  "onimusha-wots-deluxe-edition-ps5": {
+    "ID": {
+      "price": 922400,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 922400,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 3359,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3359,
+        "currency": "INR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "SG": {
+      "price": 79.12,
+      "currency": "SGD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 79.12,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 2694.3,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2694.3,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "HK": {
+      "price": 478.4,
+      "currency": "HKD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 478.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    }
+  },
+  "onimusha-wots-premium-deluxe-edition-ps5": {
+    "ID": {
+      "price": 1047200,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1047200,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 3989,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3989,
+        "currency": "INR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "SG": {
+      "price": 88.72,
+      "currency": "SGD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 88.72,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 3009.3,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3009.3,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "HK": {
+      "price": 534.4,
+      "currency": "HKD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 534.4,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    }
+  },
+  "monster-hunter-wilds-gold-edition-ps5": {
+    "ID": {
+      "price": 864750,
+      "currency": "IDR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 864750,
+        "currency": "IDR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "IN": {
+      "price": 3599,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3599,
+        "currency": "INR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "SG": {
+      "price": 74.17,
+      "currency": "SGD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 74.17,
+        "currency": "SGD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 2586.75,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2586.75,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "HK": {
+      "price": 448.5,
+      "currency": "HKD",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 448.5,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T14:59:00.000Z"
+      }
+    }
+  },
+  "sonic-racing-crossworlds-year-two-deluxe-edition-ps4-ps5": {
+    "IN": {
+      "price": 3079,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3079,
+        "currency": "INR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 2099.3,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2099.3,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-14T23:59:00.000Z"
+      }
+    }
+  },
+  "dragons-dogma-2-dark-arisen-ps5": {
+    "IN": {
+      "price": 2559,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2559,
+        "currency": "INR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 1719.2,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 1719.2,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    }
+  },
+  "mega-man-x-command-mission-ps4-ps5": {
+    "IN": {
+      "price": 312,
+      "currency": "INR",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 312,
+        "currency": "INR",
+        "status": "unknown",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
+    },
+    "TR": {
+      "price": 214.5,
+      "currency": "TRY",
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 214.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": null,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     }
   }
