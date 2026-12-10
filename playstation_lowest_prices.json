@@ -505038,7 +505038,16 @@
     "IN": {
       "price": 2399,
       "currency": "INR",
-      "date": "2026-11-20"
+      "date": "2026-11-20",
+      "currentSale": {
+        "price": 2399,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2399,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 41.5,
@@ -505057,12 +505066,30 @@
     "TR": {
       "price": 1799.4,
       "currency": "TRY",
-      "date": "2026-11-20"
+      "date": "2026-11-20",
+      "currentSale": {
+        "price": 1799.4,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1799.4,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 29.99,
       "currency": "USD",
-      "date": "2026-11-20"
+      "date": "2026-11-20",
+      "currentSale": {
+        "price": 29.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 29.99,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 238.8,
@@ -525373,7 +525400,7 @@
       "currentSale": {
         "price": 776445,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1087023,
         "saleStart": "2026-12-09",
@@ -525381,9 +525408,18 @@
       }
     },
     "IN": {
-      "price": 5249,
+      "price": 3749,
       "currency": "INR",
-      "date": "2026-11-04"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 3749,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 5249,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 69.95,
@@ -525400,9 +525436,18 @@
       }
     },
     "TR": {
-      "price": 3849.3,
+      "price": 2749.5,
       "currency": "TRY",
-      "date": "2026-11-04"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 2749.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 3849.3,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 399,
@@ -525419,9 +525464,18 @@
       }
     },
     "US": {
-      "price": 69.99,
+      "price": 49.99,
       "currency": "USD",
-      "date": "2026-11-04"
+      "date": "2026-12-10",
+      "currentSale": {
+        "price": 49.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 69.99,
+        "saleStart": "2026-12-10",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     }
   },
   "tour-de-france-2026-ps5": {
