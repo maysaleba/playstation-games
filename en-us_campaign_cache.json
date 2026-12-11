@@ -5,12 +5,12 @@
       "internalName": "cat.gma.AllDeals",
       "emsViewId": "static",
       "saleEnds": "2026-12-22T07:59:00.000Z",
-      "sampleProductId": "UP7962-CUSA60231_00-0692081211962330",
+      "sampleProductId": "UP7962-PPSA40569_00-0277910313168600",
       "sampleProductName": "Hide & Hue",
       "typeFacetCounts": {
-        "FULL_GAME": 2946,
-        "GAME_BUNDLE": 521,
-        "PREMIUM_EDITION": 231
+        "FULL_GAME": 2994,
+        "GAME_BUNDLE": 545,
+        "PREMIUM_EDITION": 244
       },
       "lastRan": "",
       "region": "en-us"
@@ -69,6 +69,24 @@
       },
       "reason": "Type facet count changed",
       "lastRan": "2026-12-09",
+      "region": "en-us"
+    },
+    "672abc54-3a78-4a8f-9559-eddc41b2fc29": {
+      "categoryId": "672abc54-3a78-4a8f-9559-eddc41b2fc29",
+      "internalName": "cat.gma.TheGameAwards",
+      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
+      "source": "emsBanner",
+      "strandName": "DEALSTOP",
+      "saleEnds": "2026-12-15T07:59:00.000Z",
+      "sampleProductId": "EP4062-PPSA38292_00-METRO2033R0PS5WW",
+      "sampleProductName": "METRO 2033 Redux",
+      "discoveredAt": "2026-12-11",
+      "typeFacetCounts": {
+        "FULL_GAME": 17,
+        "GAME_BUNDLE": 11,
+        "PREMIUM_EDITION": 13
+      },
+      "lastRan": "2026-12-11",
       "region": "en-us"
     }
   },
