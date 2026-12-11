@@ -563550,7 +563550,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 62.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-15T07:59:00.000Z"
       }
@@ -591199,7 +591199,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 1.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-15T07:59:00.000Z"
       }
@@ -591285,7 +591285,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 1.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-15T07:59:00.000Z"
       }
@@ -591371,7 +591371,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 44.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-15T07:59:00.000Z"
       }
@@ -591457,7 +591457,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 17.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-15T07:59:00.000Z"
       }
@@ -591543,7 +591543,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 19.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-15T07:59:00.000Z"
       }
@@ -591887,7 +591887,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 55.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-22T07:59:00.000Z"
       }
@@ -591973,7 +591973,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 63.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-22T07:59:00.000Z"
       }
@@ -592059,7 +592059,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 71.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-22T07:59:00.000Z"
       }
@@ -592145,7 +592145,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 59.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-22T07:59:00.000Z"
       }
@@ -592189,7 +592189,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 41.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-15T07:59:00.000Z"
       }
@@ -592233,7 +592233,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 39.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-22T07:59:00.000Z"
       }
@@ -592277,7 +592277,7 @@
         "currency": "USD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": null,
+        "historicPrice": 4.99,
         "saleStart": "2026-12-11",
         "saleEnd": "2026-12-22T07:59:00.000Z"
       }
