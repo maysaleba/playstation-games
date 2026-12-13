@@ -508270,16 +508270,7 @@
     "SG": {
       "price": 41.5,
       "currency": "SGD",
-      "date": "2026-11-20",
-      "currentSale": {
-        "price": 41.5,
-        "currency": "SGD",
-        "status": "not_low",
-        "statusRule": "ps_global_php_v1",
-        "historicPrice": 41.5,
-        "saleStart": "2026-12-09",
-        "saleEnd": "2026-12-21T14:59:00.000Z"
-      }
+      "date": "2026-11-20"
     },
     "TR": {
       "price": 1799.4,
@@ -508312,30 +508303,12 @@
     "HK": {
       "price": 238.8,
       "currency": "HKD",
-      "date": "2026-11-20",
-      "currentSale": {
-        "price": 238.8,
-        "currency": "HKD",
-        "status": "not_low",
-        "statusRule": "ps_global_php_v1",
-        "historicPrice": 238.8,
-        "saleStart": "2026-12-09",
-        "saleEnd": "2026-12-21T14:59:00.000Z"
-      }
+      "date": "2026-11-20"
     },
     "ID": {
       "price": 465534,
       "currency": "IDR",
-      "date": "2026-11-20",
-      "currentSale": {
-        "price": 465534,
-        "currency": "IDR",
-        "status": "matches_low",
-        "statusRule": "ps_global_php_v1",
-        "historicPrice": 465534,
-        "saleStart": "2026-12-09",
-        "saleEnd": "2026-12-21T14:59:00.000Z"
-      }
+      "date": "2026-11-20"
     }
   },
   "offroad-mechanic-simulator-and-car-mechanic-simulator-2021-ps5": {
