@@ -19962,7 +19962,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 86850,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -19976,7 +19976,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 374,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -19990,7 +19990,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 8.38,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -20004,7 +20004,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 209.85,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -20032,7 +20032,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 46.2,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -47893,7 +47893,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 731400,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -47907,7 +47907,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 3779,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -47921,7 +47921,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 67.14,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -47935,7 +47935,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1769.4,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -47963,7 +47963,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 382.8,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -49521,7 +49521,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1224,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -49535,7 +49535,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 902.65,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -78186,7 +78186,7 @@
       "currentSale": {
         "price": 309.6,
         "currency": "TRY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 309.6,
         "saleStart": "2026-11-30",
@@ -143711,7 +143711,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2279,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -143725,7 +143725,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1199.6,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -178702,7 +178702,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2664,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -178716,7 +178716,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1539.6,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -179443,7 +179443,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 3039,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -179457,7 +179457,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1719.6,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -234915,7 +234915,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 115800,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -234929,7 +234929,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 499,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -234943,7 +234943,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 11.18,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -234957,7 +234957,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 349.8,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -234985,7 +234985,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 61.6,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -235188,7 +235188,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 585414,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -235216,7 +235216,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 47.94,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -236144,7 +236144,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1279,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -236158,7 +236158,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 699.6,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -236539,7 +236539,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 586530,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -236553,7 +236553,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 3099,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -236567,7 +236567,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 55.8,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -236581,7 +236581,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2138.38,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -236609,7 +236609,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 323.76,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -237845,7 +237845,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 339859,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -237859,7 +237859,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1499,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -237873,7 +237873,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 28.51,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -237887,7 +237887,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1074.5,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -237915,7 +237915,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 167.16,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -238450,7 +238450,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 580140,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -238464,7 +238464,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2839,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -238478,7 +238478,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 52.73,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -238492,7 +238492,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2129.29,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -238520,7 +238520,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 308.88,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -240171,7 +240171,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 580140,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -240185,7 +240185,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2839,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -240199,7 +240199,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 52.73,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -240213,7 +240213,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2129.29,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -240241,7 +240241,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 308.88,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -243434,7 +243434,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1099,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -243448,7 +243448,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 172.62,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -244152,7 +244152,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 432180,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -244166,7 +244166,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2099,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -244180,7 +244180,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 37.75,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -244194,7 +244194,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 259.98,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -244222,7 +244222,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 238.56,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -251978,7 +251978,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 144750,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -251992,7 +251992,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 624,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -252006,7 +252006,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 14.95,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -252020,7 +252020,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 574.75,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -252048,7 +252048,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 107.8,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -253924,7 +253924,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 496891,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -253938,7 +253938,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1994,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -253952,7 +253952,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 43.46,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -253966,7 +253966,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1102.15,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -253994,7 +253994,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 244.3,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -289941,13 +289941,13 @@
   },
   "tsukihime-a-piece-of-blue-glass-moon-ps4": {
     "ID": {
-      "price": 419400,
+      "price": 387945,
       "currency": "IDR",
-      "date": "2026-05-27",
+      "date": "2026-12-14",
       "currentSale": {
-        "price": 460095,
+        "price": 387945,
         "currency": "IDR",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 419400,
         "saleStart": "2026-11-30",
@@ -289973,11 +289973,11 @@
       "currency": "SGD",
       "date": "2026-11-30",
       "currentSale": {
-        "price": 38.45,
+        "price": 44.95,
         "currency": "SGD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": 48.83,
+        "historicPrice": 38.45,
         "saleStart": "2026-11-30",
         "saleEnd": "2026-12-21T14:59:00.000Z"
       }
@@ -290011,11 +290011,11 @@
       }
     },
     "HK": {
-      "price": 234,
+      "price": 199,
       "currency": "HKD",
-      "date": "2026-11-30",
+      "date": "2026-12-14",
       "currentSale": {
-        "price": 234,
+        "price": 199,
         "currency": "HKD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
@@ -314357,7 +314357,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 443556,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -314371,7 +314371,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1919,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -314385,7 +314385,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 39.89,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -314399,7 +314399,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1379.6,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -314427,7 +314427,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 227.2,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -320271,7 +320271,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1049,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -320285,7 +320285,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 773.7,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -323175,7 +323175,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1749,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -323189,7 +323189,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1189.65,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     }
   },
@@ -385743,7 +385743,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 383200,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -385757,7 +385757,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2310,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -385771,7 +385771,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 36.6,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -385785,7 +385785,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1192.5,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -385813,7 +385813,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 201,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -413656,7 +413656,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 432180,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -413670,7 +413670,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2499,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -413684,7 +413684,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 41.11,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -413698,7 +413698,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 309.5,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -413726,7 +413726,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 284,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -449942,7 +449942,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1874,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -449956,7 +449956,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1311.75,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -449984,7 +449984,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 41.94,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "ID": {
@@ -449998,7 +449998,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 482017,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "HK": {
@@ -450012,7 +450012,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 231,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -463137,7 +463137,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 33.95,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -463151,7 +463151,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1799,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -463165,7 +463165,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1049.4,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -463193,7 +463193,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 485514,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "HK": {
@@ -463207,7 +463207,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 238.8,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -463639,7 +463639,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 13.57,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -463653,7 +463653,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 374,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -463667,7 +463667,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 212.25,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -463695,7 +463695,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 154845,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "HK": {
@@ -463709,7 +463709,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 74,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -494418,7 +494418,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2399,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -494432,7 +494432,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 49.4,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -494446,7 +494446,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1724.5,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -494474,7 +494474,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 284.5,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "ID": {
@@ -494488,7 +494488,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 554445,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -494504,7 +494504,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1999,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -494523,7 +494523,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1499.5,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -498105,7 +498105,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 23.92,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -498129,7 +498129,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 143.2,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "ID": {
@@ -498143,7 +498143,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 354312,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -507056,7 +507056,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 4311,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -507070,7 +507070,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 80.17,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -507084,7 +507084,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2963.73,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -507112,7 +507112,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 471,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "ID": {
@@ -507126,7 +507126,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 973192,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     }
   },
@@ -508256,16 +508256,7 @@
     "IN": {
       "price": 2399,
       "currency": "INR",
-      "date": "2026-11-20",
-      "currentSale": {
-        "price": 2399,
-        "currency": "INR",
-        "status": "not_low",
-        "statusRule": "ps_global_php_v1",
-        "historicPrice": 2399,
-        "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-21T23:59:00.000Z"
-      }
+      "date": "2026-11-20"
     },
     "SG": {
       "price": 41.5,
@@ -508275,30 +508266,12 @@
     "TR": {
       "price": 1799.4,
       "currency": "TRY",
-      "date": "2026-11-20",
-      "currentSale": {
-        "price": 1799.4,
-        "currency": "TRY",
-        "status": "not_low",
-        "statusRule": "ps_global_php_v1",
-        "historicPrice": 1799.4,
-        "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-21T23:59:00.000Z"
-      }
+      "date": "2026-11-20"
     },
     "US": {
       "price": 29.99,
       "currency": "USD",
-      "date": "2026-11-20",
-      "currentSale": {
-        "price": 29.99,
-        "currency": "USD",
-        "status": "not_low",
-        "statusRule": "ps_global_php_v1",
-        "historicPrice": 29.99,
-        "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-22T07:59:00.000Z"
-      }
+      "date": "2026-11-20"
     },
     "HK": {
       "price": 238.8,
@@ -538412,7 +538385,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 626595,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -538426,7 +538399,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2399,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -538440,7 +538413,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 56.85,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -538454,7 +538427,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1724.5,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "HK": {
@@ -538468,7 +538441,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 264,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "US": {
@@ -550506,7 +550479,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 380952,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -550520,7 +550493,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1599,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -550534,7 +550507,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 34.14,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -550548,7 +550521,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1039.2,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "HK": {
@@ -550562,7 +550535,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 190.4,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "US": {
@@ -554932,7 +554905,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 149250,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -554946,7 +554919,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 824,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -554960,7 +554933,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 15,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -554974,7 +554947,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 524.25,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "HK": {
@@ -554988,7 +554961,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 88.5,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "US": {
@@ -563278,7 +563251,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 776223,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -563292,7 +563265,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 4078,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -563306,7 +563279,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 62.93,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -563320,7 +563293,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2099.3,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "HK": {
@@ -563334,7 +563307,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 397.6,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "US": {
@@ -563364,7 +563337,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 736152,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -563378,7 +563351,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 3199,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -563392,7 +563365,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 61.52,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -563406,7 +563379,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2399.2,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "HK": {
@@ -563420,7 +563393,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 318.4,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "US": {
@@ -563482,7 +563455,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1319956,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "SG": {
@@ -563496,7 +563469,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 93.41,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "HK": {
@@ -563510,7 +563483,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 551.65,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -563524,7 +563497,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 4479,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -563538,7 +563511,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 3009.3,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {
@@ -563856,7 +563829,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1064800,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -563870,7 +563843,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 3839,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -563884,7 +563857,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 87.92,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -563898,7 +563871,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2759.2,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "HK": {
@@ -563912,7 +563885,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 479.2,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "US": {
@@ -575471,11 +575444,11 @@
       "currency": "IDR",
       "date": "2026-12-03",
       "currentSale": {
-        "price": 247752,
+        "price": 309912,
         "currency": "IDR",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
-        "historicPrice": 309912,
+        "historicPrice": 247752,
         "saleStart": "2026-11-30",
         "saleEnd": "2026-12-21T14:59:00.000Z"
       }
@@ -575499,7 +575472,7 @@
       "currency": "SGD",
       "date": "2026-11-30",
       "currentSale": {
-        "price": 25.52,
+        "price": 20.72,
         "currency": "SGD",
         "status": "not_low",
         "statusRule": "ps_global_php_v1",
@@ -575527,9 +575500,9 @@
       "currency": "HKD",
       "date": "2026-11-30",
       "currentSale": {
-        "price": 71.2,
+        "price": 87.2,
         "currency": "HKD",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 71.2,
         "saleStart": "2026-11-30",
@@ -591045,7 +591018,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 776223,
         "saleStart": "2026-12-07",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -591059,7 +591032,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 3359,
         "saleStart": "2026-12-07",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -591073,7 +591046,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 78.37,
         "saleStart": "2026-12-07",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -591087,7 +591060,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1504.3,
         "saleStart": "2026-12-07",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "HK": {
@@ -591101,7 +591074,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 397.6,
         "saleStart": "2026-12-07",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "US": {
@@ -591131,7 +591104,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 30969,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -591145,7 +591118,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 166,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -591159,7 +591132,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2.59,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -591173,7 +591146,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 84.9,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "HK": {
@@ -591187,7 +591160,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 14.8,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "US": {
@@ -591217,7 +591190,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 30969,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -591231,7 +591204,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 166,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -591245,7 +591218,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2.59,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -591259,7 +591232,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 84.9,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "HK": {
@@ -591273,7 +591246,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 14.8,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "US": {
@@ -591303,7 +591276,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 523642,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -591317,7 +591290,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 3746,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -591331,7 +591304,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 57.22,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -591345,7 +591318,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1934.25,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "HK": {
@@ -591359,7 +591332,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 298.5,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "US": {
@@ -591389,7 +591362,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 138861,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -591403,7 +591376,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1573,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -591417,7 +591390,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 17.01,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -591431,7 +591404,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 811.8,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "HK": {
@@ -591445,7 +591418,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 97.2,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "US": {
@@ -591475,7 +591448,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 309912,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "IN": {
@@ -591489,7 +591462,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 1664,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "SG": {
@@ -591503,7 +591476,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 28.43,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "TR": {
@@ -591517,7 +591490,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 863.2,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "HK": {
@@ -591531,7 +591504,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 158.4,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T14:59:00.000Z"
+        "saleEnd": "2026-12-21T14:59:00.000Z"
       }
     },
     "US": {
@@ -592163,7 +592136,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 3079,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "TR": {
@@ -592177,7 +592150,7 @@
         "statusRule": "ps_global_php_v1",
         "historicPrice": 2099.3,
         "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-14T23:59:00.000Z"
+        "saleEnd": "2026-12-21T23:59:00.000Z"
       }
     },
     "US": {

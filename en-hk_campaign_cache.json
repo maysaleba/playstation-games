@@ -44,12 +44,12 @@
       "sampleProductName": "Echo Flight (English)",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 957,
-        "GAME_BUNDLE": 164,
-        "PREMIUM_EDITION": 71
+        "FULL_GAME": 891,
+        "GAME_BUNDLE": 137,
+        "PREMIUM_EDITION": 58
       },
       "reason": "Type facet count changed",
-      "lastRan": "2026-12-09",
+      "lastRan": "2026-12-14",
       "region": "en-hk"
     },
     "747c0b44-e890-4ea0-8134-0c3c4052439b": {
@@ -63,30 +63,12 @@
       "sampleProductName": "Echo Flight (English)",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 1088,
-        "GAME_BUNDLE": 272,
-        "PREMIUM_EDITION": 148
+        "FULL_GAME": 1004,
+        "GAME_BUNDLE": 206,
+        "PREMIUM_EDITION": 115
       },
       "reason": "Type facet count changed",
-      "lastRan": "2026-12-09",
-      "region": "en-hk"
-    },
-    "2511d7c7-2aef-4483-b71c-56d944858e0b": {
-      "categoryId": "2511d7c7-2aef-4483-b71c-56d944858e0b",
-      "internalName": "cat.am.The_Game_Awards",
-      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
-      "source": "emsBanner",
-      "strandName": "DEALSTOP",
-      "saleEnds": "2026-12-14T14:59:00.000Z",
-      "sampleProductId": "EP4062-PPSA38292_00-METRO2033R0PS5WW",
-      "sampleProductName": "METRO 2033 Redux (English)",
-      "discoveredAt": "2026-12-10",
-      "typeFacetCounts": {
-        "FULL_GAME": 17,
-        "GAME_BUNDLE": 7,
-        "PREMIUM_EDITION": 10
-      },
-      "lastRan": "2026-12-10",
+      "lastRan": "2026-12-14",
       "region": "en-hk"
     }
   },
@@ -416,6 +398,27 @@
       "region": "en-hk",
       "endedReason": "missing from deals page",
       "endedDetectedAt": "2026-11-30",
+      "ended": true
+    },
+    "2511d7c7-2aef-4483-b71c-56d944858e0b": {
+      "categoryId": "2511d7c7-2aef-4483-b71c-56d944858e0b",
+      "internalName": "cat.am.The_Game_Awards",
+      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
+      "source": "emsBanner",
+      "strandName": "DEALSTOP",
+      "saleEnds": "2026-12-14T14:59:00.000Z",
+      "sampleProductId": "EP4062-PPSA38292_00-METRO2033R0PS5WW",
+      "sampleProductName": "METRO 2033 Redux (English)",
+      "discoveredAt": "2026-12-10",
+      "typeFacetCounts": {
+        "FULL_GAME": 17,
+        "GAME_BUNDLE": 7,
+        "PREMIUM_EDITION": 10
+      },
+      "lastRan": "2026-12-10",
+      "region": "en-hk",
+      "endedReason": "missing from deals page",
+      "endedDetectedAt": "2026-12-14",
       "ended": true
     }
   }
