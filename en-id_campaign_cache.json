@@ -5,10 +5,10 @@
       "internalName": "cat.gma.AllDeals",
       "emsViewId": "static",
       "saleEnds": "2026-12-21T14:59:00.000Z",
-      "sampleProductId": "HP7989-CUSA60230_00-0294952193727571",
+      "sampleProductId": "HP7989-PPSA40568_00-0794301484158737",
       "sampleProductName": "Echo Flight (English)",
       "typeFacetCounts": {
-        "FULL_GAME": 1723,
+        "FULL_GAME": 1717,
         "GAME_BUNDLE": 279,
         "PREMIUM_EDITION": 138
       },
@@ -64,11 +64,12 @@
       "sampleProductName": "Innocent Memory (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 692,
+        "FULL_GAME": 686,
         "GAME_BUNDLE": 53,
         "PREMIUM_EDITION": 19
       },
-      "lastRan": "2026-11-30",
+      "reason": "Type facet count changed",
+      "lastRan": "2026-12-15",
       "region": "en-id"
     }
   },

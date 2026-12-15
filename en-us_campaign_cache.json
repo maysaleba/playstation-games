@@ -8,8 +8,8 @@
       "sampleProductId": "UP7962-PPSA40569_00-0277910313168600",
       "sampleProductName": "Hide & Hue",
       "typeFacetCounts": {
-        "FULL_GAME": 2994,
-        "GAME_BUNDLE": 545,
+        "FULL_GAME": 2988,
+        "GAME_BUNDLE": 544,
         "PREMIUM_EDITION": 244
       },
       "lastRan": "",
@@ -26,11 +26,12 @@
       "sampleProductName": "Innocent Memory",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 1017,
+        "FULL_GAME": 1012,
         "GAME_BUNDLE": 74,
         "PREMIUM_EDITION": 33
       },
-      "lastRan": "2026-11-30",
+      "reason": "Type facet count changed",
+      "lastRan": "2026-12-15",
       "region": "en-us"
     },
     "e4712de4-d6c9-493c-bb68-fa30ef00d87a": {
@@ -44,12 +45,12 @@
       "sampleProductName": "Hide & Hue",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 1936,
-        "GAME_BUNDLE": 435,
-        "PREMIUM_EDITION": 194
+        "FULL_GAME": 1799,
+        "GAME_BUNDLE": 361,
+        "PREMIUM_EDITION": 125
       },
       "reason": "Type facet count changed",
-      "lastRan": "2026-12-09",
+      "lastRan": "2026-12-15",
       "region": "en-us"
     },
     "1ff2ab95-b4f4-4c19-988e-f28f5c3e4eaf": {
@@ -63,12 +64,12 @@
       "sampleProductName": "Hide & Hue",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 1847,
-        "GAME_BUNDLE": 327,
-        "PREMIUM_EDITION": 113
+        "FULL_GAME": 1729,
+        "GAME_BUNDLE": 290,
+        "PREMIUM_EDITION": 83
       },
       "reason": "Type facet count changed",
-      "lastRan": "2026-12-09",
+      "lastRan": "2026-12-15",
       "region": "en-us"
     }
   },

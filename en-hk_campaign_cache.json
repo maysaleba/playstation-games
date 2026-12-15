@@ -8,7 +8,7 @@
       "sampleProductId": "HP7989-PPSA40568_00-0794301484158737",
       "sampleProductName": "Echo Flight (English)",
       "typeFacetCounts": {
-        "FULL_GAME": 1693,
+        "FULL_GAME": 1687,
         "GAME_BUNDLE": 266,
         "PREMIUM_EDITION": 134
       },
@@ -26,11 +26,12 @@
       "sampleProductName": "Innocent Memory (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "discoveredAt": "2026-11-30",
       "typeFacetCounts": {
-        "FULL_GAME": 694,
+        "FULL_GAME": 688,
         "GAME_BUNDLE": 53,
         "PREMIUM_EDITION": 19
       },
-      "lastRan": "2026-11-30",
+      "reason": "Type facet count changed",
+      "lastRan": "2026-12-15",
       "region": "en-hk"
     },
     "1f85c6fc-1c48-4e23-b819-99181cfa0323": {
