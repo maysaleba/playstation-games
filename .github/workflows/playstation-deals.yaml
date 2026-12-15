@@ -3,10 +3,6 @@ name: PlayStation Deals Pipeline
 on:
   workflow_dispatch:
 
-  schedule:
-    - cron: '0 23 * * *'  # 11:00 AM NZST (23:00 UTC previous day)
-    - cron: '0 4 * * *'   # 4:00 PM NZST (04:00 UTC same day)
-
 concurrency:
   group: playstation-deals
   cancel-in-progress: false
