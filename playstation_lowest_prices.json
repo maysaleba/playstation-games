@@ -1434,7 +1434,7 @@
       "currentSale": {
         "price": 193695,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 193695,
         "saleStart": "2026-11-30",
@@ -1493,7 +1493,7 @@
       "currentSale": {
         "price": 193695,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 193695,
         "saleStart": "2026-11-30",
@@ -41744,7 +41744,7 @@
       "currentSale": {
         "price": 107.9,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 107.9,
         "saleStart": "2026-11-30",
@@ -73983,7 +73983,7 @@
       "currentSale": {
         "price": 154956,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 193695,
         "saleStart": "2026-11-30",
@@ -74025,7 +74025,7 @@
       "currentSale": {
         "price": 431.6,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 485.55,
         "saleStart": "2026-11-30",
@@ -89925,7 +89925,7 @@
       "currentSale": {
         "price": 96847,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 116217,
         "saleStart": "2026-11-30",
@@ -89967,7 +89967,7 @@
       "currentSale": {
         "price": 269.75,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 431.6,
         "saleStart": "2026-11-30",
@@ -133257,7 +133257,7 @@
       "currentSale": {
         "price": 116.1,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 116.1,
         "saleStart": "2026-11-30",
@@ -133621,7 +133621,7 @@
       "currentSale": {
         "price": 116.1,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 116.1,
         "saleStart": "2026-11-30",
@@ -137642,7 +137642,7 @@
       "currentSale": {
         "price": 137.2,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 154.35,
         "saleStart": "2026-11-30",
@@ -137670,7 +137670,7 @@
       "currentSale": {
         "price": 49284,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 49284,
         "saleStart": "2026-11-30",
@@ -259500,7 +259500,7 @@
       "currentSale": {
         "price": 116217,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 174500,
         "saleStart": "2026-11-30",
@@ -259542,7 +259542,7 @@
       "currentSale": {
         "price": 323.7,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 539.5,
         "saleStart": "2026-11-30",
@@ -276099,7 +276099,7 @@
       "currentSale": {
         "price": 539.5,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 539.5,
         "saleStart": "2026-11-30",
@@ -346006,7 +346006,7 @@
       "currentSale": {
         "price": 215.8,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 215.8,
         "saleStart": "2026-11-30",
@@ -346034,7 +346034,7 @@
       "currentSale": {
         "price": 77478,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 77478,
         "saleStart": "2026-11-30",
@@ -375433,7 +375433,7 @@
       "currentSale": {
         "price": 213064,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 244300,
         "saleStart": "2026-11-30",
@@ -375475,7 +375475,7 @@
       "currentSale": {
         "price": 593.45,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 647.4,
         "saleStart": "2026-11-30",
@@ -375519,7 +375519,7 @@
       "currentSale": {
         "price": 213064,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 244300,
         "saleStart": "2026-11-30",
@@ -375561,7 +375561,7 @@
       "currentSale": {
         "price": 593.45,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 647.4,
         "saleStart": "2026-11-30",
@@ -445618,7 +445618,7 @@
       "currentSale": {
         "price": 701.35,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 809.25,
         "saleStart": "2026-11-30",
@@ -445646,7 +445646,7 @@
       "currentSale": {
         "price": 251803,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 290542,
         "saleStart": "2026-11-30",
@@ -457390,7 +457390,7 @@
       "currentSale": {
         "price": 647.4,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 647.4,
         "saleStart": "2026-11-30",
@@ -457418,7 +457418,7 @@
       "currentSale": {
         "price": 232434,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 232434,
         "saleStart": "2026-11-30",
@@ -487008,7 +487008,7 @@
       "currentSale": {
         "price": 485.55,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 539.5,
         "saleStart": "2026-11-30",
@@ -487050,7 +487050,7 @@
       "currentSale": {
         "price": 174325,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 174325,
         "saleStart": "2026-11-30",
@@ -537585,7 +537585,7 @@
       "currentSale": {
         "price": 290542,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 309912,
         "saleStart": "2026-11-30",
@@ -537627,7 +537627,7 @@
       "currentSale": {
         "price": 809.25,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 863.2,
         "saleStart": "2026-11-30",
@@ -541255,7 +541255,7 @@
       "currentSale": {
         "price": 809.25,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 863.2,
         "saleStart": "2026-11-30",
@@ -541283,7 +541283,7 @@
       "currentSale": {
         "price": 290542,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 309912,
         "saleStart": "2026-11-30",
@@ -543600,7 +543600,7 @@
       "currentSale": {
         "price": 271173,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 333333,
         "saleStart": "2026-11-30",
@@ -543628,7 +543628,7 @@
       "currentSale": {
         "price": 755.3,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 909.3,
         "saleStart": "2026-11-30",
@@ -543672,7 +543672,7 @@
       "currentSale": {
         "price": 271173,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 333333,
         "saleStart": "2026-11-30",
@@ -543700,7 +543700,7 @@
       "currentSale": {
         "price": 755.3,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 909.3,
         "saleStart": "2026-11-30",
@@ -544307,7 +544307,7 @@
       "currentSale": {
         "price": 193695,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 193695,
         "saleStart": "2026-11-30",
@@ -544349,7 +544349,7 @@
       "currentSale": {
         "price": 539.5,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 539.5,
         "saleStart": "2026-11-30",
@@ -563631,7 +563631,7 @@
       "currentSale": {
         "price": 309912,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 309912,
         "saleStart": "2026-11-30",
@@ -563673,7 +563673,7 @@
       "currentSale": {
         "price": 863.2,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 863.2,
         "saleStart": "2026-11-30",
@@ -564535,7 +564535,7 @@
       "currentSale": {
         "price": 174325,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 174325,
         "saleStart": "2026-11-30",
@@ -564577,7 +564577,7 @@
       "currentSale": {
         "price": 485.55,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 485.55,
         "saleStart": "2026-11-30",
@@ -565267,7 +565267,7 @@
       "currentSale": {
         "price": 309912,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 309912,
         "saleStart": "2026-11-30",
@@ -565309,7 +565309,7 @@
       "currentSale": {
         "price": 863.2,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 863.2,
         "saleStart": "2026-11-30",
