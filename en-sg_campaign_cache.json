@@ -8,9 +8,9 @@
       "sampleProductId": "HP7989-CUSA60230_00-0294952193727571",
       "sampleProductName": "Echo Flight (English)",
       "typeFacetCounts": {
-        "FULL_GAME": 1713,
-        "GAME_BUNDLE": 281,
-        "PREMIUM_EDITION": 139
+        "FULL_GAME": 1728,
+        "GAME_BUNDLE": 287,
+        "PREMIUM_EDITION": 148
       },
       "lastRan": "",
       "region": "en-sg"
@@ -70,6 +70,24 @@
       },
       "reason": "Type facet count changed",
       "lastRan": "2026-12-15",
+      "region": "en-sg"
+    },
+    "755e3c9c-9a6a-4345-a805-f6c72e9d5e6f": {
+      "categoryId": "755e3c9c-9a6a-4345-a805-f6c72e9d5e6f",
+      "internalName": "cat.gma.Plus_Holiday_Sale_JAN_2025re",
+      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
+      "source": "emsBanner",
+      "strandName": "DEALSTOP",
+      "saleEnds": "2027-01-08T14:59:00.000Z",
+      "sampleProductId": "JP9200-PPSA24487_00-MARBUNDLE0000003",
+      "sampleProductName": "Marathon Deluxe Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "discoveredAt": "2026-12-17",
+      "typeFacetCounts": {
+        "FULL_GAME": 201,
+        "GAME_BUNDLE": 77,
+        "PREMIUM_EDITION": 54
+      },
+      "lastRan": "2026-12-17",
       "region": "en-sg"
     }
   },
