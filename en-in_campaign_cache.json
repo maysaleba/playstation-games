@@ -83,10 +83,11 @@
       "sampleProductName": "Insurgency: Sandstorm - 4-Year Anniversary Edition",
       "discoveredAt": "2026-12-18",
       "typeFacetCounts": {
-        "FULL_GAME": 62,
-        "GAME_BUNDLE": 30,
-        "PREMIUM_EDITION": 23
+        "FULL_GAME": 159,
+        "GAME_BUNDLE": 52,
+        "PREMIUM_EDITION": 52
       },
+      "reason": "Type facet count changed",
       "lastRan": "2026-12-18",
       "region": "en-in"
     }

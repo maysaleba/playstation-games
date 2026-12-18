@@ -1434,7 +1434,7 @@
       "currentSale": {
         "price": 193695,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 193695,
         "saleStart": "2026-11-30",
@@ -1493,7 +1493,7 @@
       "currentSale": {
         "price": 193695,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 193695,
         "saleStart": "2026-11-30",
@@ -22288,7 +22288,16 @@
     "US": {
       "price": 11.99,
       "currency": "USD",
-      "date": "2026-05-26"
+      "date": "2026-05-26",
+      "currentSale": {
+        "price": 11.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 11.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 92,
@@ -22405,7 +22414,16 @@
     "US": {
       "price": 23.99,
       "currency": "USD",
-      "date": "2026-05-26"
+      "date": "2026-05-26",
+      "currentSale": {
+        "price": 23.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 23.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 154,
@@ -28076,7 +28094,16 @@
     "US": {
       "price": 13.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 13.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 13.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 109.6,
@@ -28153,7 +28180,16 @@
     "US": {
       "price": 32.49,
       "currency": "USD",
-      "date": "2026-07-15"
+      "date": "2026-07-15",
+      "currentSale": {
+        "price": 32.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 32.49,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 252,
@@ -41882,7 +41918,7 @@
       "currentSale": {
         "price": 38739,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 38739,
         "saleStart": "2026-11-30",
@@ -41924,7 +41960,7 @@
       "currentSale": {
         "price": 107.9,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 107.9,
         "saleStart": "2026-11-30",
@@ -62425,7 +62461,16 @@
     "US": {
       "price": 29.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 29.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 29.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 234,
@@ -62866,7 +62911,16 @@
     "US": {
       "price": 14.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 14.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 14.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 114,
@@ -64201,7 +64255,16 @@
     "US": {
       "price": 9.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 9.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 9.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 77.6,
@@ -64278,7 +64341,16 @@
     "US": {
       "price": 11.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 11.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 11.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 93.6,
@@ -66478,7 +66550,16 @@
     "US": {
       "price": 24.99,
       "currency": "USD",
-      "date": "2026-05-26"
+      "date": "2026-05-26",
+      "currentSale": {
+        "price": 49.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 24.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     }
   },
   "ea-sports-madden-nfl-26-ps5": {
@@ -74352,7 +74433,7 @@
       "currentSale": {
         "price": 154956,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 193695,
         "saleStart": "2026-11-30",
@@ -74394,7 +74475,7 @@
       "currentSale": {
         "price": 431.6,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 485.55,
         "saleStart": "2026-11-30",
@@ -90294,7 +90375,7 @@
       "currentSale": {
         "price": 96847,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 116217,
         "saleStart": "2026-11-30",
@@ -90336,7 +90417,7 @@
       "currentSale": {
         "price": 269.75,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 431.6,
         "saleStart": "2026-11-30",
@@ -133626,7 +133707,7 @@
       "currentSale": {
         "price": 116.1,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 116.1,
         "saleStart": "2026-11-30",
@@ -133990,7 +134071,7 @@
       "currentSale": {
         "price": 116.1,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 116.1,
         "saleStart": "2026-11-30",
@@ -135302,7 +135383,7 @@
       "currentSale": {
         "price": 132534,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 159200,
         "saleStart": "2026-11-30",
@@ -135340,7 +135421,7 @@
       "currentSale": {
         "price": 7.19,
         "currency": "USD",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 9.59,
         "saleStart": "2026-11-30",
@@ -138011,7 +138092,7 @@
       "currentSale": {
         "price": 137.2,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 154.35,
         "saleStart": "2026-11-30",
@@ -138039,7 +138120,7 @@
       "currentSale": {
         "price": 49284,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 49284,
         "saleStart": "2026-11-30",
@@ -139689,9 +139770,18 @@
       }
     },
     "US": {
-      "price": 39.99,
+      "price": 29.99,
       "currency": "USD",
-      "date": "2026-06-20"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 29.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 39.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "ID": {
       "price": 465867,
@@ -193830,7 +193920,7 @@
       "currentSale": {
         "price": 77.1,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 77.1,
         "saleStart": "2026-11-30",
@@ -230923,7 +231013,16 @@
     "US": {
       "price": 15.99,
       "currency": "USD",
-      "date": "2026-07-15"
+      "date": "2026-07-15",
+      "currentSale": {
+        "price": 15.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 15.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 127.6,
@@ -230973,7 +231072,16 @@
     "US": {
       "price": 12.49,
       "currency": "USD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 12.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 12.49,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 99.5,
@@ -231405,7 +231513,16 @@
     "US": {
       "price": 29.99,
       "currency": "USD",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 29.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 29.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 216,
@@ -232979,7 +233096,16 @@
     "US": {
       "price": 10.49,
       "currency": "USD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 10.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 10.49,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 82.35,
@@ -235978,7 +236104,16 @@
     "US": {
       "price": 7.99,
       "currency": "USD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 7.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 7.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2027-01-09T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 79.8,
@@ -237773,7 +237908,16 @@
     "US": {
       "price": 14.99,
       "currency": "USD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 14.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 14.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 113,
@@ -238154,9 +238298,18 @@
       }
     },
     "US": {
-      "price": 5.99,
+      "price": 5.39,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 5.39,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 5.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 42,
@@ -239805,7 +239958,16 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 39.25,
@@ -245256,7 +245418,16 @@
     "US": {
       "price": 17.49,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 17.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 17.49,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 137.25,
@@ -253999,7 +254170,16 @@
     "US": {
       "price": 5.99,
       "currency": "USD",
-      "date": "2026-07-15"
+      "date": "2026-07-15",
+      "currentSale": {
+        "price": 5.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 5.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 46.9,
@@ -254081,7 +254261,16 @@
     "US": {
       "price": 7.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 7.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 7.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 63.8,
@@ -256156,7 +256345,16 @@
     "US": {
       "price": 51.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 51.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 51.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 407.2,
@@ -256233,7 +256431,16 @@
     "US": {
       "price": 39.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 39.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 39.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 315.2,
@@ -256308,9 +256515,18 @@
       }
     },
     "US": {
-      "price": 24.49,
+      "price": 17.49,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 17.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 24.49,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 137,
@@ -256717,9 +256933,18 @@
       }
     },
     "US": {
-      "price": 13.99,
+      "price": 9.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 9.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 13.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 77.5,
@@ -260481,7 +260706,7 @@
       "currentSale": {
         "price": 116217,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 174500,
         "saleStart": "2026-11-30",
@@ -260523,7 +260748,7 @@
       "currentSale": {
         "price": 323.7,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 539.5,
         "saleStart": "2026-11-30",
@@ -266547,7 +266772,16 @@
     "US": {
       "price": 24.74,
       "currency": "USD",
-      "date": "2026-09-23"
+      "date": "2026-09-23",
+      "currentSale": {
+        "price": 24.74,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 24.74,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 191.4,
@@ -267606,7 +267840,16 @@
     "US": {
       "price": 24.74,
       "currency": "USD",
-      "date": "2026-09-23"
+      "date": "2026-09-23",
+      "currentSale": {
+        "price": 24.74,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 24.74,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 191.4,
@@ -270990,7 +271233,16 @@
     "US": {
       "price": 14.99,
       "currency": "USD",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 14.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 14.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 119,
@@ -277215,7 +277467,7 @@
       "currentSale": {
         "price": 539.5,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 539.5,
         "saleStart": "2026-11-30",
@@ -297290,7 +297542,7 @@
       "currentSale": {
         "price": 874,
         "currency": "INR",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 874,
         "saleStart": "2026-11-30",
@@ -347122,7 +347374,7 @@
       "currentSale": {
         "price": 215.8,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 215.8,
         "saleStart": "2026-11-30",
@@ -347150,7 +347402,7 @@
       "currentSale": {
         "price": 77478,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 77478,
         "saleStart": "2026-11-30",
@@ -355911,7 +356163,16 @@
     "US": {
       "price": 26.99,
       "currency": "USD",
-      "date": "2026-11-20"
+      "date": "2026-11-20",
+      "currentSale": {
+        "price": 26.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 26.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2027-01-09T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 202.05,
@@ -376567,7 +376828,7 @@
       "currentSale": {
         "price": 213064,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 244300,
         "saleStart": "2026-11-30",
@@ -376609,7 +376870,7 @@
       "currentSale": {
         "price": 593.45,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 647.4,
         "saleStart": "2026-11-30",
@@ -376653,7 +376914,7 @@
       "currentSale": {
         "price": 213064,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 244300,
         "saleStart": "2026-11-30",
@@ -376695,7 +376956,7 @@
       "currentSale": {
         "price": 593.45,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 647.4,
         "saleStart": "2026-11-30",
@@ -386194,9 +386455,18 @@
       }
     },
     "US": {
-      "price": 29.99,
+      "price": 19.99,
       "currency": "USD",
-      "date": "2026-07-27"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 19.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 29.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 155.6,
@@ -409930,7 +410200,16 @@
     "US": {
       "price": 5.99,
       "currency": "USD",
-      "date": "2026-07-27"
+      "date": "2026-07-27",
+      "currentSale": {
+        "price": 5.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 5.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 30.8,
@@ -443376,7 +443655,16 @@
     "US": {
       "price": 24.99,
       "currency": "USD",
-      "date": "2026-09-09"
+      "date": "2026-09-09",
+      "currentSale": {
+        "price": 24.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 24.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     },
     "HK": {
       "price": 199.5,
@@ -446887,7 +447175,7 @@
       "currentSale": {
         "price": 701.35,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 809.25,
         "saleStart": "2026-11-30",
@@ -446915,7 +447203,7 @@
       "currentSale": {
         "price": 251803,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 290542,
         "saleStart": "2026-11-30",
@@ -458659,7 +458947,7 @@
       "currentSale": {
         "price": 647.4,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 647.4,
         "saleStart": "2026-11-30",
@@ -458687,7 +458975,7 @@
       "currentSale": {
         "price": 232434,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 232434,
         "saleStart": "2026-11-30",
@@ -488277,7 +488565,7 @@
       "currentSale": {
         "price": 485.55,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 539.5,
         "saleStart": "2026-11-30",
@@ -488319,7 +488607,7 @@
       "currentSale": {
         "price": 174325,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 174325,
         "saleStart": "2026-11-30",
@@ -516417,16 +516705,7 @@
     "US": {
       "price": 49.99,
       "currency": "USD",
-      "date": "2026-12-10",
-      "currentSale": {
-        "price": 49.99,
-        "currency": "USD",
-        "status": "not_low",
-        "statusRule": "ps_global_php_v1",
-        "historicPrice": 49.99,
-        "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-22T07:59:00.000Z"
-      }
+      "date": "2026-12-10"
     }
   },
   "tour-de-france-2026-ps5": {
@@ -516503,7 +516782,16 @@
     "US": {
       "price": 34.99,
       "currency": "USD",
-      "date": "2026-08-12"
+      "date": "2026-08-12",
+      "currentSale": {
+        "price": 34.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 34.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     }
   },
   "tour-de-france-2026-deluxe-edition-ps5": {
@@ -522495,7 +522783,16 @@
     "US": {
       "price": 20.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 20.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 20.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     }
   },
   "the-mound-omen-of-cthulhu-deluxe-edition-ps5": {
@@ -538899,7 +539196,7 @@
       "currentSale": {
         "price": 290542,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 309912,
         "saleStart": "2026-11-30",
@@ -538941,7 +539238,7 @@
       "currentSale": {
         "price": 809.25,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 863.2,
         "saleStart": "2026-11-30",
@@ -541757,9 +542054,18 @@
       }
     },
     "US": {
-      "price": 31.49,
+      "price": 27.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 27.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 31.49,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     }
   },
   "ea-sports-kickoff-bundle-ps5": {
@@ -541834,9 +542140,18 @@
       "date": "2026-10-07"
     },
     "US": {
-      "price": 34.99,
+      "price": 27.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 27.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 34.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     }
   },
   "full-stride-ps5": {
@@ -541916,9 +542231,18 @@
       "date": "2026-10-07"
     },
     "US": {
-      "price": 34.99,
+      "price": 27.99,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 27.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 34.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     }
   },
   "grizzy-and-the-lemmings-crazy-party-ps4": {
@@ -542650,7 +542974,7 @@
       "currentSale": {
         "price": 809.25,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 863.2,
         "saleStart": "2026-11-30",
@@ -542678,7 +543002,7 @@
       "currentSale": {
         "price": 290542,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 309912,
         "saleStart": "2026-11-30",
@@ -544995,7 +545319,7 @@
       "currentSale": {
         "price": 271173,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 333333,
         "saleStart": "2026-11-30",
@@ -545023,7 +545347,7 @@
       "currentSale": {
         "price": 755.3,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 909.3,
         "saleStart": "2026-11-30",
@@ -545067,7 +545391,7 @@
       "currentSale": {
         "price": 271173,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 333333,
         "saleStart": "2026-11-30",
@@ -545095,7 +545419,7 @@
       "currentSale": {
         "price": 755.3,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "new_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 909.3,
         "saleStart": "2026-11-30",
@@ -545702,7 +546026,7 @@
       "currentSale": {
         "price": 193695,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 193695,
         "saleStart": "2026-11-30",
@@ -545744,7 +546068,7 @@
       "currentSale": {
         "price": 539.5,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 539.5,
         "saleStart": "2026-11-30",
@@ -556947,7 +557271,16 @@
     "US": {
       "price": 29.69,
       "currency": "USD",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 29.69,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 29.69,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-22T07:59:00.000Z"
+      }
     }
   },
   "marvel-tokon-fighting-souls-ps5": {
@@ -565071,7 +565404,7 @@
       "currentSale": {
         "price": 309912,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 309912,
         "saleStart": "2026-11-30",
@@ -565113,7 +565446,7 @@
       "currentSale": {
         "price": 863.2,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 863.2,
         "saleStart": "2026-11-30",
@@ -565975,7 +566308,7 @@
       "currentSale": {
         "price": 174325,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 174325,
         "saleStart": "2026-11-30",
@@ -566017,7 +566350,7 @@
       "currentSale": {
         "price": 485.55,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 485.55,
         "saleStart": "2026-11-30",
@@ -566707,7 +567040,7 @@
       "currentSale": {
         "price": 309912,
         "currency": "IDR",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 309912,
         "saleStart": "2026-11-30",
@@ -566749,7 +567082,7 @@
       "currentSale": {
         "price": 863.2,
         "currency": "TRY",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 863.2,
         "saleStart": "2026-11-30",
