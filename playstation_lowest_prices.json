@@ -22246,7 +22246,16 @@
     "IN": {
       "price": 799,
       "currency": "INR",
-      "date": "2026-07-02"
+      "date": "2026-07-02",
+      "currentSale": {
+        "price": 799,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 799,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 12.27,
@@ -22265,7 +22274,16 @@
     "TR": {
       "price": 119.8,
       "currency": "TRY",
-      "date": "2026-07-02"
+      "date": "2026-07-02",
+      "currentSale": {
+        "price": 119.8,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 119.8,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 11.99,
@@ -22345,7 +22363,16 @@
     "IN": {
       "price": 1539,
       "currency": "INR",
-      "date": "2026-05-26"
+      "date": "2026-05-26",
+      "currentSale": {
+        "price": 1539,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1539,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 20.93,
@@ -22364,7 +22391,16 @@
     "TR": {
       "price": 147.8,
       "currency": "TRY",
-      "date": "2026-05-26"
+      "date": "2026-05-26",
+      "currentSale": {
+        "price": 147.8,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 147.8,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 23.99,
@@ -27998,7 +28034,16 @@
     "IN": {
       "price": 1119,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 1119,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1119,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 19.58,
@@ -28017,7 +28062,16 @@
     "TR": {
       "price": 559.8,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 559.8,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 559.8,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 13.99,
@@ -28057,7 +28111,16 @@
     "IN": {
       "price": 2424,
       "currency": "INR",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 2424,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2424,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 46.22,
@@ -28076,7 +28139,16 @@
     "TR": {
       "price": 1224.75,
       "currency": "TRY",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 1224.75,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1224.75,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 32.49,
@@ -62311,7 +62383,16 @@
     "IN": {
       "price": 2099,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 2099,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2099,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 42.45,
@@ -62330,7 +62411,16 @@
     "TR": {
       "price": 1049.5,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 1049.5,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1049.5,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 29.99,
@@ -62734,7 +62824,16 @@
     "IN": {
       "price": 1049,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 1049,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1049,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 19.95,
@@ -62753,7 +62852,16 @@
     "TR": {
       "price": 524.5,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 524.5,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 524.5,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 14.99,
@@ -64051,7 +64159,16 @@
     "IN": {
       "price": 799,
       "currency": "INR",
-      "date": "2026-05-26"
+      "date": "2026-05-26",
+      "currentSale": {
+        "price": 839,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 799,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 13.18,
@@ -64070,7 +64187,16 @@
     "TR": {
       "price": 249.8,
       "currency": "TRY",
-      "date": "2026-05-26"
+      "date": "2026-05-26",
+      "currentSale": {
+        "price": 515.8,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 249.8,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 9.99,
@@ -64110,7 +64236,16 @@
     "IN": {
       "price": 979,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 979,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 979,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 15.98,
@@ -64129,7 +64264,16 @@
     "TR": {
       "price": 375.8,
       "currency": "TRY",
-      "date": "2026-05-26"
+      "date": "2026-05-26",
+      "currentSale": {
+        "price": 599.8,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 375.8,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 11.99,
@@ -66320,7 +66464,16 @@
     "TR": {
       "price": 1000,
       "currency": "TRY",
-      "date": "2026-05-26"
+      "date": "2026-05-26",
+      "currentSale": {
+        "price": 2749.5,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1000,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 24.99,
@@ -139508,14 +139661,32 @@
   },
   "bleach-rebirth-of-souls-ultimate-edition-ps4-ps5": {
     "IN": {
-      "price": 3599,
+      "price": 2159,
       "currency": "INR",
-      "date": "2026-07-26"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 2159,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 3599,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
-      "price": 1949.5,
+      "price": 1169.7,
       "currency": "TRY",
-      "date": "2026-07-26"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 1169.7,
+        "currency": "TRY",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1949.5,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 39.99,
@@ -139529,7 +139700,7 @@
       "currentSale": {
         "price": 465867,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 699500,
         "saleStart": "2026-11-30",
@@ -230719,7 +230890,16 @@
     "IN": {
       "price": 1199,
       "currency": "INR",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 1199,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1199,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 22.39,
@@ -230729,7 +230909,16 @@
     "TR": {
       "price": 659.99,
       "currency": "TRY",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 659.99,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 659.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 15.99,
@@ -230751,7 +230940,16 @@
     "IN": {
       "price": 999,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 999,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 999,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 17.29,
@@ -230761,7 +230959,16 @@
     "TR": {
       "price": 450,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 450,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 450,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 12.49,
@@ -231170,12 +231377,30 @@
     "IN": {
       "price": 2497,
       "currency": "INR",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 2497,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2497,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "TR": {
       "price": 1311.75,
       "currency": "TRY",
-      "date": "2026-06-10"
+      "date": "2026-06-10",
+      "currentSale": {
+        "price": 1311.75,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1311.75,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 29.99,
@@ -232721,7 +232946,16 @@
     "IN": {
       "price": 674,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 674,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 674,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 14.36,
@@ -232731,7 +232965,16 @@
     "TR": {
       "price": 435,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 435,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 435,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 10.49,
@@ -235702,7 +235945,16 @@
     "IN": {
       "price": 699,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 699,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 699,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 14.24,
@@ -235712,7 +235964,16 @@
     "TR": {
       "price": 359.99,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 359.99,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 359.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 7.99,
@@ -237411,7 +237672,16 @@
     "IN": {
       "price": 834,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 834,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 834,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 12.55,
@@ -237421,7 +237691,16 @@
     "TR": {
       "price": 349.5,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 349.5,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 349.5,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 9.99,
@@ -237452,7 +237731,16 @@
     "IN": {
       "price": 1149,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 1149,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1149,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 19.27,
@@ -237471,7 +237759,16 @@
     "TR": {
       "price": 524.75,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 524.75,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 524.75,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 14.99,
@@ -237824,9 +238121,18 @@
       "date": "2026-11-16"
     },
     "IN": {
-      "price": 299,
+      "price": 269,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 269,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 299,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 7.6,
@@ -237834,9 +238140,18 @@
       "date": "2026-11-16"
     },
     "TR": {
-      "price": 209.8,
+      "price": 188.82,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 188.82,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 209.8,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 5.99,
@@ -244899,7 +245214,16 @@
     "IN": {
       "price": 1249,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 1249,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1249,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 23.72,
@@ -244918,7 +245242,16 @@
     "TR": {
       "price": 725,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 725,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 725,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 17.49,
@@ -253633,7 +253966,16 @@
     "IN": {
       "price": 399,
       "currency": "INR",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 399,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 399,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 8.13,
@@ -253643,7 +253985,16 @@
     "TR": {
       "price": 260,
       "currency": "TRY",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 260,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 260,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 5.99,
@@ -253697,7 +254048,16 @@
     "IN": {
       "price": 499,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 499,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 499,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 11.18,
@@ -253707,7 +254067,16 @@
     "TR": {
       "price": 299.99,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 299.99,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 299.99,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 7.99,
@@ -255745,7 +256114,16 @@
     "IN": {
       "price": 3899,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 3899,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 3899,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 67.2,
@@ -255764,7 +256142,16 @@
     "TR": {
       "price": 2239.6,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 2239.6,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2239.6,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 51.99,
@@ -255804,7 +256191,16 @@
     "IN": {
       "price": 2999,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 2999,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2999,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 51.6,
@@ -255823,7 +256219,16 @@
     "TR": {
       "price": 1439.6,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 1439.6,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1439.6,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 39.99,
@@ -255853,7 +256258,7 @@
       "currentSale": {
         "price": 283050,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 396270,
         "saleStart": "2026-12-17",
@@ -255861,9 +256266,18 @@
       }
     },
     "IN": {
-      "price": 1889,
+      "price": 1349,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 1349,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1889,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 23.22,
@@ -255880,9 +256294,18 @@
       }
     },
     "TR": {
-      "price": 857.15,
+      "price": 612.25,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 612.25,
+        "currency": "TRY",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 857.15,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 24.49,
@@ -256244,7 +256667,7 @@
       "currentSale": {
         "price": 162615,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 227661,
         "saleStart": "2026-12-17",
@@ -256252,9 +256675,18 @@
       }
     },
     "IN": {
-      "price": 1165,
+      "price": 832,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 832,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1165,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 13.25,
@@ -256271,9 +256703,18 @@
       }
     },
     "TR": {
-      "price": 489.65,
+      "price": 349.75,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 349.75,
+        "currency": "TRY",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 489.65,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 13.99,
@@ -266064,7 +266505,16 @@
     "IN": {
       "price": 1511,
       "currency": "INR",
-      "date": "2026-09-23"
+      "date": "2026-09-23",
+      "currentSale": {
+        "price": 1511,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1511,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 34.67,
@@ -266083,7 +266533,16 @@
     "TR": {
       "price": 879.45,
       "currency": "TRY",
-      "date": "2026-09-23"
+      "date": "2026-09-23",
+      "currentSale": {
+        "price": 879.45,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 879.45,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 24.74,
@@ -267105,7 +267564,16 @@
     "IN": {
       "price": 1511,
       "currency": "INR",
-      "date": "2026-09-23"
+      "date": "2026-09-23",
+      "currentSale": {
+        "price": 1511,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1511,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 34.67,
@@ -267124,7 +267592,16 @@
     "TR": {
       "price": 879.45,
       "currency": "TRY",
-      "date": "2026-09-23"
+      "date": "2026-09-23",
+      "currentSale": {
+        "price": 879.45,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 879.45,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 24.74,
@@ -270471,7 +270948,16 @@
     "IN": {
       "price": 1248,
       "currency": "INR",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 1248,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1248,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 18.95,
@@ -270490,7 +270976,16 @@
     "TR": {
       "price": 524.5,
       "currency": "TRY",
-      "date": "2026-05-27"
+      "date": "2026-05-27",
+      "currentSale": {
+        "price": 524.5,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 524.5,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 14.99,
@@ -355360,7 +355855,16 @@
     "TR": {
       "price": 1012.05,
       "currency": "TRY",
-      "date": "2026-11-20"
+      "date": "2026-11-20",
+      "currentSale": {
+        "price": 1012.05,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1012.05,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "ID": {
       "price": 303750,
@@ -355379,7 +355883,16 @@
     "IN": {
       "price": 1664,
       "currency": "INR",
-      "date": "2026-11-20"
+      "date": "2026-11-20",
+      "currentSale": {
+        "price": 1664,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1664,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 33.7,
@@ -355419,16 +355932,7 @@
     "TR": {
       "price": 749.5,
       "currency": "TRY",
-      "date": "2026-11-20",
-      "currentSale": {
-        "price": 749.5,
-        "currency": "TRY",
-        "status": "not_low",
-        "statusRule": "ps_global_php_v1",
-        "historicPrice": 749.5,
-        "saleStart": "2026-12-12",
-        "saleEnd": "2026-12-21T23:59:00.000Z"
-      }
+      "date": "2026-11-20"
     },
     "ID": {
       "price": 225000,
@@ -355438,16 +355942,7 @@
     "IN": {
       "price": 1224,
       "currency": "INR",
-      "date": "2026-11-20",
-      "currentSale": {
-        "price": 1224,
-        "currency": "INR",
-        "status": "not_low",
-        "statusRule": "ps_global_php_v1",
-        "historicPrice": 1224,
-        "saleStart": "2026-12-12",
-        "saleEnd": "2026-12-21T23:59:00.000Z"
-      }
+      "date": "2026-11-20"
     },
     "SG": {
       "price": 24.95,
@@ -355457,16 +355952,7 @@
     "US": {
       "price": 19.99,
       "currency": "USD",
-      "date": "2026-11-20",
-      "currentSale": {
-        "price": 19.99,
-        "currency": "USD",
-        "status": "not_low",
-        "statusRule": "ps_global_php_v1",
-        "historicPrice": 19.99,
-        "saleStart": "2026-12-12",
-        "saleEnd": "2026-12-22T07:59:00.000Z"
-      }
+      "date": "2026-11-20"
     },
     "HK": {
       "price": 149.5,
@@ -385658,7 +386144,7 @@
       "currentSale": {
         "price": 326118,
         "currency": "IDR",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 489177,
         "saleStart": "2026-12-17",
@@ -385666,9 +386152,18 @@
       }
     },
     "IN": {
-      "price": 2099,
+      "price": 1399,
       "currency": "INR",
-      "date": "2026-07-26"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 1399,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2099,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 27.98,
@@ -385685,9 +386180,18 @@
       }
     },
     "TR": {
-      "price": 1049.7,
+      "price": 699.8,
       "currency": "TRY",
-      "date": "2026-07-26"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 699.8,
+        "currency": "TRY",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1049.7,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 29.99,
@@ -409384,7 +409888,16 @@
     "IN": {
       "price": 419,
       "currency": "INR",
-      "date": "2026-07-26"
+      "date": "2026-07-26",
+      "currentSale": {
+        "price": 419,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 419,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 5.49,
@@ -409403,7 +409916,16 @@
     "TR": {
       "price": 107.85,
       "currency": "TRY",
-      "date": "2026-07-26"
+      "date": "2026-07-26",
+      "currentSale": {
+        "price": 107.85,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 107.85,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 5.99,
@@ -442812,7 +443334,16 @@
     "IN": {
       "price": 1699,
       "currency": "INR",
-      "date": "2026-09-09"
+      "date": "2026-09-09",
+      "currentSale": {
+        "price": 1699,
+        "currency": "INR",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1699,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 35.12,
@@ -442831,7 +443362,16 @@
     "TR": {
       "price": 874.75,
       "currency": "TRY",
-      "date": "2026-09-09"
+      "date": "2026-09-09",
+      "currentSale": {
+        "price": 874.75,
+        "currency": "TRY",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 874.75,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "US": {
       "price": 24.99,
@@ -515857,16 +516397,7 @@
     "IN": {
       "price": 3749,
       "currency": "INR",
-      "date": "2026-12-10",
-      "currentSale": {
-        "price": 3749,
-        "currency": "INR",
-        "status": "new_low",
-        "statusRule": "ps_global_php_v1",
-        "historicPrice": 5249,
-        "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-21T23:59:00.000Z"
-      }
+      "date": "2026-12-10"
     },
     "SG": {
       "price": 69.95,
@@ -515876,16 +516407,7 @@
     "TR": {
       "price": 2749.5,
       "currency": "TRY",
-      "date": "2026-12-10",
-      "currentSale": {
-        "price": 2749.5,
-        "currency": "TRY",
-        "status": "not_low",
-        "statusRule": "ps_global_php_v1",
-        "historicPrice": 3849.3,
-        "saleStart": "2026-12-10",
-        "saleEnd": "2026-12-21T23:59:00.000Z"
-      }
+      "date": "2026-12-10"
     },
     "HK": {
       "price": 399,
@@ -515925,7 +516447,16 @@
     "IN": {
       "price": 2099,
       "currency": "INR",
-      "date": "2026-08-11"
+      "date": "2026-08-11",
+      "currentSale": {
+        "price": 2099,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2099,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 41.5,
@@ -515944,7 +516475,16 @@
     "TR": {
       "price": 1504.3,
       "currency": "TRY",
-      "date": "2026-08-11"
+      "date": "2026-08-11",
+      "currentSale": {
+        "price": 1504.3,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1504.3,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 238.8,
@@ -521899,7 +522439,16 @@
     "IN": {
       "price": 1399,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 1399,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1399,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 29.87,
@@ -521918,7 +522467,16 @@
     "TR": {
       "price": 909.3,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 909.3,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 909.3,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 166.6,
@@ -541143,9 +541701,18 @@
       }
     },
     "IN": {
-      "price": 2249,
+      "price": 1999,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 1999,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2249,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 39.6,
@@ -541162,9 +541729,18 @@
       }
     },
     "TR": {
-      "price": 1799.55,
+      "price": 1599.6,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 1599.6,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1799.55,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 219.2,
@@ -541220,9 +541796,18 @@
       "date": "2026-10-07"
     },
     "IN": {
-      "price": 2499,
+      "price": 1999,
       "currency": "INR",
-      "date": "2026-10-07"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 1999,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2499,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 47.45,
@@ -541230,9 +541815,18 @@
       "date": "2026-10-07"
     },
     "TR": {
-      "price": 1999.5,
+      "price": 1599.6,
       "currency": "TRY",
-      "date": "2026-10-07"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 1599.6,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1999.5,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 274.5,
@@ -541284,9 +541878,18 @@
       "date": "2026-10-07"
     },
     "IN": {
-      "price": 2499,
+      "price": 1999,
       "currency": "INR",
-      "date": "2026-10-07"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 1999,
+        "currency": "INR",
+        "status": "new_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2499,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 47.45,
@@ -541294,9 +541897,18 @@
       "date": "2026-10-07"
     },
     "TR": {
-      "price": 1999.5,
+      "price": 1599.6,
       "currency": "TRY",
-      "date": "2026-10-07"
+      "date": "2026-12-18",
+      "currentSale": {
+        "price": 1599.6,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1999.5,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 274.5,
@@ -556279,7 +556891,16 @@
     "IN": {
       "price": 2078,
       "currency": "INR",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 2078,
+        "currency": "INR",
+        "status": "matches_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 2078,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "SG": {
       "price": 39.56,
@@ -556298,7 +556919,16 @@
     "TR": {
       "price": 1270.17,
       "currency": "TRY",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 1270.17,
+        "currency": "TRY",
+        "status": "not_low",
+        "statusRule": "ps_global_php_v1",
+        "historicPrice": 1270.17,
+        "saleStart": "2026-12-18",
+        "saleEnd": "2026-12-21T23:59:00.000Z"
+      }
     },
     "HK": {
       "price": 230.34,
