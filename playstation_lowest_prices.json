@@ -84034,7 +84034,7 @@
       "currentSale": {
         "price": 787,
         "currency": "INR",
-        "status": "not_low",
+        "status": "matches_low",
         "statusRule": "ps_global_php_v1",
         "historicPrice": 787,
         "saleStart": "2026-11-30",
