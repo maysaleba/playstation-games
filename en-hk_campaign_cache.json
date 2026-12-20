@@ -4,13 +4,13 @@
       "categoryId": "3f772501-f6f8-49b7-abac-874a88ca4897",
       "internalName": "cat.gma.AllDeals",
       "emsViewId": "static",
-      "saleEnds": "2026-12-21T14:59:00.000Z",
-      "sampleProductId": "HP7989-CUSA60230_00-0294952193727571",
-      "sampleProductName": "Echo Flight (English)",
+      "saleEnds": "2027-01-08T14:59:00.000Z",
+      "sampleProductId": "UP1001-CUSA03979_00-BIOSHOCKCOLLECTN",
+      "sampleProductName": "BioShock: Legacy Collection (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "typeFacetCounts": {
-        "FULL_GAME": 1702,
-        "GAME_BUNDLE": 272,
-        "PREMIUM_EDITION": 143
+        "FULL_GAME": 5115,
+        "GAME_BUNDLE": 740,
+        "PREMIUM_EDITION": 471
       },
       "lastRan": "",
       "region": "en-hk"
@@ -72,22 +72,23 @@
       "lastRan": "2026-12-14",
       "region": "en-hk"
     },
-    "755e3c9c-9a6a-4345-a805-f6c72e9d5e6f": {
-      "categoryId": "755e3c9c-9a6a-4345-a805-f6c72e9d5e6f",
-      "internalName": "cat.gma.Plus_Holiday_Sale_JAN_2025re",
-      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
-      "source": "emsBanner",
-      "strandName": "DEALSTOP",
+    "5007d0af-34cf-4998-a19b-4209dc398927": {
+      "categoryId": "5007d0af-34cf-4998-a19b-4209dc398927",
+      "internalName": "Holiday Sale",
+      "emsViewId": "90b8245e-e4cd-11f1-b9dc-729c792e57a0",
+      "source": "emsStrandCategoryId",
+      "strandName": "[CRO] [PROMO] January Sale 2026 Part 1 - Web - Hub - See All Strand - SIEAsia",
+      "parentViewId": "df5c14f5-e4cd-11f1-acfb-7aaf57713233",
       "saleEnds": "2027-01-08T14:59:00.000Z",
-      "sampleProductId": "JP9200-PPSA24487_00-MARBUNDLE0000003",
-      "sampleProductName": "Marathon Deluxe Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "discoveredAt": "2026-12-17",
+      "sampleProductId": "EP2919-CUSA60370_00-0373630558061340",
+      "sampleProductName": "Lizard Lady vs the Aliens (English)",
+      "discoveredAt": "2026-12-20",
       "typeFacetCounts": {
-        "FULL_GAME": 198,
-        "GAME_BUNDLE": 77,
-        "PREMIUM_EDITION": 54
+        "FULL_GAME": 2972,
+        "GAME_BUNDLE": 425,
+        "PREMIUM_EDITION": 318
       },
-      "lastRan": "2026-12-17",
+      "lastRan": "2026-12-20",
       "region": "en-hk"
     }
   },
@@ -438,6 +439,27 @@
       "region": "en-hk",
       "endedReason": "missing from deals page",
       "endedDetectedAt": "2026-12-14",
+      "ended": true
+    },
+    "755e3c9c-9a6a-4345-a805-f6c72e9d5e6f": {
+      "categoryId": "755e3c9c-9a6a-4345-a805-f6c72e9d5e6f",
+      "internalName": "cat.gma.Plus_Holiday_Sale_JAN_2025re",
+      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
+      "source": "emsBanner",
+      "strandName": "DEALSTOP",
+      "saleEnds": "2027-01-08T14:59:00.000Z",
+      "sampleProductId": "JP9200-PPSA24487_00-MARBUNDLE0000003",
+      "sampleProductName": "Marathon Deluxe Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "discoveredAt": "2026-12-17",
+      "typeFacetCounts": {
+        "FULL_GAME": 198,
+        "GAME_BUNDLE": 77,
+        "PREMIUM_EDITION": 54
+      },
+      "lastRan": "2026-12-17",
+      "region": "en-hk",
+      "endedReason": "missing from deals page",
+      "endedDetectedAt": "2026-12-20",
       "ended": true
     }
   }
