@@ -4,13 +4,13 @@
       "categoryId": "3f772501-f6f8-49b7-abac-874a88ca4897",
       "internalName": "cat.gma.AllDeals",
       "emsViewId": "static",
-      "saleEnds": "2026-12-21T23:59:00.000Z",
-      "sampleProductId": "EP7960-PPSA40570_00-0042945636287161",
-      "sampleProductName": "Hide & Hue",
+      "saleEnds": "2027-01-08T23:59:00.000Z",
+      "sampleProductId": "UP0082-PPSA35901_00-KHCOLLECTION01EN",
+      "sampleProductName": "KINGDOM HEARTS Collection [I～III]",
       "typeFacetCounts": {
-        "FULL_GAME": 2516,
-        "GAME_BUNDLE": 455,
-        "PREMIUM_EDITION": 168
+        "FULL_GAME": 7464,
+        "GAME_BUNDLE": 1282,
+        "PREMIUM_EDITION": 568
       },
       "lastRan": "",
       "region": "en-tr"
@@ -72,23 +72,23 @@
       "lastRan": "2026-12-15",
       "region": "en-tr"
     },
-    "e344bcc9-9fe3-4a64-a63d-14c387776149": {
-      "categoryId": "e344bcc9-9fe3-4a64-a63d-14c387776149",
-      "internalName": "cat.gma.Plus_Holiday_Sale_JAN_2025re",
-      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
-      "source": "emsBanner",
-      "strandName": "DEALSTOP",
-      "saleEnds": "2026-12-21T23:59:00.000Z",
-      "sampleProductId": "EP4133-PPSA09741_00-SANDSTORM4YANNIV",
-      "sampleProductName": "Insurgency: Sandstorm - 4-Year Anniversary Edition",
-      "discoveredAt": "2026-12-18",
+    "d9585cb9-0877-4ff7-a6ee-6b83bc535955": {
+      "categoryId": "d9585cb9-0877-4ff7-a6ee-6b83bc535955",
+      "internalName": "January Sale",
+      "emsViewId": "90b8245e-e4cd-11f1-b9dc-729c792e57a0",
+      "source": "emsStrandCategoryId",
+      "strandName": "[CRO] [PROMO] January Sale 2026 Part 1 - Web - Hub - See All Strand - SIEE",
+      "parentViewId": "df5c14f5-e4cd-11f1-acfb-7aaf57713233",
+      "saleEnds": "2027-01-08T23:59:00.000Z",
+      "sampleProductId": "UP7702-PPSA18176_00-0776468914713737",
+      "sampleProductName": "Hello Kitty Island Adventure - Ultimate Edition",
+      "discoveredAt": "2026-12-21",
       "typeFacetCounts": {
-        "FULL_GAME": 159,
-        "GAME_BUNDLE": 52,
-        "PREMIUM_EDITION": 52
+        "FULL_GAME": 2709,
+        "GAME_BUNDLE": 521,
+        "PREMIUM_EDITION": 329
       },
-      "reason": "Type facet count changed",
-      "lastRan": "2026-12-18",
+      "lastRan": "2026-12-21",
       "region": "en-tr"
     }
   },
@@ -542,6 +542,28 @@
       "region": "en-tr",
       "endedReason": "missing from deals page",
       "endedDetectedAt": "2026-12-14",
+      "ended": true
+    },
+    "e344bcc9-9fe3-4a64-a63d-14c387776149": {
+      "categoryId": "e344bcc9-9fe3-4a64-a63d-14c387776149",
+      "internalName": "cat.gma.Plus_Holiday_Sale_JAN_2025re",
+      "emsViewId": "6d9f9ea9-d7bf-11ee-a31f-a2110459ffc0",
+      "source": "emsBanner",
+      "strandName": "DEALSTOP",
+      "saleEnds": "2026-12-21T23:59:00.000Z",
+      "sampleProductId": "EP4133-PPSA09741_00-SANDSTORM4YANNIV",
+      "sampleProductName": "Insurgency: Sandstorm - 4-Year Anniversary Edition",
+      "discoveredAt": "2026-12-18",
+      "typeFacetCounts": {
+        "FULL_GAME": 159,
+        "GAME_BUNDLE": 52,
+        "PREMIUM_EDITION": 52
+      },
+      "reason": "Type facet count changed",
+      "lastRan": "2026-12-18",
+      "region": "en-tr",
+      "endedReason": "missing from deals page",
+      "endedDetectedAt": "2026-12-21",
       "ended": true
     }
   }
